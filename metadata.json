@@ -1,6 +1,6 @@
 {
-  "name": "L'ÉLOQUENCE",
-  "description": "An exquisite fine dining experience celebrating high gastronomy, seasonal artistry, and culinary elegance.",
+  "name": "NK Foods",
+  "description": "An exquisite fine dining and gourmet culinary experience featuring Pakistani, Chinese, and International signature dishes with instant email notification services.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

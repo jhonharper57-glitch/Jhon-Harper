@@ -6,9 +6,10 @@ interface DishDetailModalProps {
   dish: MenuItem | null;
   onClose: () => void;
   onBookTable: () => void;
+  onAddToCart?: (dish: MenuItem) => void;
 }
 
-export const DishDetailModal: React.FC<DishDetailModalProps> = ({ dish, onClose, onBookTable }) => {
+export const DishDetailModal: React.FC<DishDetailModalProps> = ({ dish, onClose, onBookTable, onAddToCart }) => {
   if (!dish) return null;
 
   return (
@@ -37,7 +38,7 @@ export const DishDetailModal: React.FC<DishDetailModalProps> = ({ dish, onClose,
           <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between">
             <div>
               <span className="font-serif-cormorant italic text-lg text-[#c5a059]">
-                {dish.frenchName}
+                {dish.subName || dish.frenchName}
               </span>
               <h2 className="font-serif-playfair text-2xl sm:text-3xl font-bold text-[#e0ded8] mt-1">
                 {dish.name}

@@ -1,5 +1,10 @@
 import { MenuItem, TastingMenu, SupplierPartner, Review } from '../types';
 
+import pakistaniMuttonKarahiImg from '../assets/images/pakistani_mutton_karahi_1785419484721.jpg';
+import chickenBiryaniLuxuryImg from '../assets/images/chicken_biryani_luxury_1785419501814.jpg';
+import chineseSichuanBeefImg from '../assets/images/chinese_sichuan_beef_1785419518419.jpg';
+import chineseDimSumImg from '../assets/images/chinese_dim_sum_1785419537598.jpg';
+
 export const IMAGES = {
   heroScallop: "https://lh3.googleusercontent.com/aida-public/AB6AXuDaM06zdoSrnFjym_GoVRSIpeHHX2I-3MSUnZ5KJwUtRsFczUMtHcOo2UJmCbKs_dtEgAMMIx89yuz_3Ij33vgQj5epOWv733Ceg05K1lhM83lpImHG6T_vXi8kQa2ULxcT5iLfj-mW7CtGarJjtZ47bFFdwIG4fb2oW9TKqZhR88gP7aVgdaztb0rx2V9ndKammOUfb-12ZBO5swGUsAaGkVxdRLbo1lPRcYJoRjSs_x49109K1A",
   symphonyEarth: "https://lh3.googleusercontent.com/aida-public/AB6AXuDbYutp2Fn0mVnjViWJ4DC82DW3Vm8e5zDcsAjBQsbt2LfMSuONFDDdXaK3yGjSO5Qc_wi9pcebqdVSz4LnJnZitOsKVfjFMDh3rK9uLljKJGajGZG3F7CUS72io7ADiWvbtK69PTKW9VXeNmoGrZlavkgDtN0q8FyzROJDSORPbZRrskvLPH_r-aqClVaXI6LpfHckf3HcNNUVcx42AzHf_t87PgSIvFDZzTOrGclkSKsTx_XbMw",
@@ -21,14 +26,99 @@ export const IMAGES = {
   vegetables: "https://lh3.googleusercontent.com/aida-public/AB6AXuDBvWYNV7re-HwKba0uy6sYFQiej7CgJs8s2yNwr7W31DcMNp0dmPz8ZNvjPEvGsR3uXdMIOaqgHCiAMTmQfKj0aJpuU15Kkn5ZU5eMPBV7415iGCOmst0UecMSCVIFdvi9dRfSYE83qTeoIQGBeVcKISBYxTm_TRQyUfOJb2aVMnZTJN5D-AglX_WupScOqlRu9Pt107KPSG8-lEV9tvWt4RQCHDf128BuvE95KGBoGBR_9h6EeA",
   farmLandscape: "https://lh3.googleusercontent.com/aida-public/AB6AXuABFDO0ckxYFwyox_WCValFX8YmZI0Be_ta9dA7UPEF4Gvs50wPluaFkT7R2lENKT0WHnuyAUbJBHIvxhHv_NWa538OcZPuctudppnn1pU6jw22hsecQMmYEXTmauSSK6t3rnBv1LwD9OifbTnH56xEgEXZvDrU65QWQQFoziN-AYo8bw-vJIWi8sVL1jQESBf1jPFR4JeCWGdfEBvnLofefAewFlnzEAD6vHOZpMH_CN6r4kKoBA",
   macroIngredients: "https://lh3.googleusercontent.com/aida-public/AB6AXuCbTGSaqOD1SjHcPHSPTCedo6Q_JgLsrCQJOs4ulDrJcF6hWcC8abIFv9rcdVL7tEYHMBS_fsS3R_2FHCfSQlzFEbtsuT-80tuhhiqM-ivubTWhOb4N0jFLbq8s15JWKPLgdll5kM74KDvmWemZKbhiXJU1KbQSm3x-Lx4b4qXmxF-g38LbLEusWwxhE2NVTazJ6bCLzUWSMOwCxpbpHa5-Va5FmoEsazLi1MiJvse6ncxrmeS6Mw",
+  muttonKarahi: pakistaniMuttonKarahiImg,
+  chickenBiryani: chickenBiryaniLuxuryImg,
+  sichuanBeef: chineseSichuanBeefImg,
+  dimSum: chineseDimSumImg
 };
 
 export const CHEF_FEATURED_DISHES: MenuItem[] = [
   {
+    id: 'mutton-karahi-royale',
+    name: "Royal Mutton Karahi",
+    subName: "Traditional Clay Wok Curry",
+    category: 'pakistani',
+    cuisine: 'pakistani',
+    description: "Tender mountain mutton slow-cooked in a cast iron wok with fresh vine tomatoes, julienne ginger, green chilies, and organic desi ghee.",
+    ingredients: ["Fresh Mutton", "Vine Tomatoes", "Julienne Ginger", "Green Chilies", "Organic Desi Ghee", "Whole Spices"],
+    price: 3800,
+    imageUrl: IMAGES.muttonKarahi,
+    dietary: ['chef-signature', 'halal'],
+    origin: "Pakistani Culinary Tradition",
+    winePairing: {
+      name: "Spiced Mint Cooler",
+      vintage: "Fresh",
+      region: "NK Signature Bar",
+      note: "Refreshing mint and cumin undertones complementing the warm wok spices."
+    }
+  },
+  {
+    id: 'sichuan-wagyu-beef',
+    name: "Sichuan Fiery Wagyu Beef",
+    subName: "Wok-Seared Peppercorn Beef",
+    category: 'chinese',
+    cuisine: 'chinese',
+    description: "Wok-tossed thin slices of premium Wagyu beef with fiery Sichuan peppercorns, crispy red chilies, scallions, and signature dark soy glaze.",
+    ingredients: ["Wagyu Beef", "Sichuan Peppercorns", "Crispy Red Chilies", "Scallions", "Dark Soy Glaze"],
+    price: 4500,
+    imageUrl: IMAGES.sichuanBeef,
+    dietary: ['chef-signature', 'halal'],
+    origin: "Sichuan Gourmet Heritage",
+    winePairing: {
+      name: "Chilled Jasmine Tea Nectar",
+      vintage: "Estate Reserve",
+      region: "NK Tea Cellar",
+      note: "Floral Jasmine notes cutting gently through the lip-tingling Sichuan pepper."
+    }
+  },
+  {
+    id: 'chicken-dum-biryani',
+    name: "Special Dum Chicken Biryani",
+    subName: "Saffron Royal Rice",
+    category: 'pakistani',
+    cuisine: 'pakistani',
+    description: "Long-grain Basmati rice sealed in dum clay pot with marinated spiced chicken, saffron thread infusion, fried golden onions, and fresh mint.",
+    ingredients: ["Aged Basmati Rice", "Spiced Chicken", "Saffron", "Caramelized Onions", "Fresh Mint", "Cardamom"],
+    price: 2400,
+    imageUrl: IMAGES.chickenBiryani,
+    dietary: ['chef-signature', 'halal'],
+    origin: "Mughlai Heritage Kitchens",
+    winePairing: {
+      name: "Zeera Cucumber Raita Pairing",
+      vintage: "Chilled",
+      region: "NK Kitchens",
+      note: "Cooling yogurt infusion balancing rich saffron rice spices."
+    }
+  },
+  {
+    id: 'handcrafted-dim-sum',
+    name: "Steamed Prawn & Mushroom Dim Sum",
+    subName: "Handcrafted Artisan Dumplings",
+    category: 'chinese',
+    cuisine: 'chinese',
+    description: "Delicate handcrafted translucent dumplings filled with succulent minced prawns, shiitake mushrooms, and sesame oil served with homemade chili oil.",
+    ingredients: ["Wild Sea Prawns", "Shiitake Mushrooms", "Sesame Oil", "Artisanal Wrapper", "Chili Oil"],
+    price: 2600,
+    imageUrl: IMAGES.dimSum,
+    dietary: ['pescatarian', 'chef-signature', 'halal'],
+    origin: "Cantonese Dim Sum Masters",
+    winePairing: {
+      name: "White Dragon Oolong Brew",
+      vintage: "2023",
+      region: "Highland Tea Reserve",
+      note: "Silky tea finish matching delicate seafood wrappers."
+    }
+  }
+];
+
+export const FULL_MENU_ITEMS: MenuItem[] = [
+  ...CHEF_FEATURED_DISHES,
+  {
     id: 'symphony-earth',
     name: "Symphony of the Earth",
-    frenchName: "Baked Celeriac & Black Truffle",
+    subName: "Baked Celeriac & Black Truffle",
     category: 'entree',
+    cuisine: 'international',
     description: "Salt-baked celeriac root, black winter truffle emulsion, toasted hazelnut crunch, and hand-gathered wild sorrel.",
     ingredients: ["Celeriac", "Black Truffle", "Hazelnuts", "Wild Sorrel", "Aged Butter"],
     price: 6500,
@@ -44,9 +134,10 @@ export const CHEF_FEATURED_DISHES: MenuItem[] = [
   },
   {
     id: 'maritime-whisper',
-    name: "Maritime Whisper",
-    frenchName: "Pan-Seared Scallops & Caviar",
+    name: "Maritime Whisper Scallops",
+    subName: "Pan-Seared Scallops & Caviar",
     category: 'entree',
+    cuisine: 'international',
     description: "Pan-seared diver scallops, wild sea lettuce velvet, Oscietra caviar pearls, and citrus-infused sea foam.",
     ingredients: ["Diver Scallops", "Oscietra Caviar", "Sea Lettuce", "Yuzu Foam", "Samphire"],
     price: 8500,
@@ -61,237 +152,246 @@ export const CHEF_FEATURED_DISHES: MenuItem[] = [
     }
   },
   {
-    id: 'celestial-citrus',
-    name: "Celestial Citrus",
-    frenchName: "Bergamot Tart & Burnt Honey Sorbet",
-    category: 'dessert',
-    description: "Deconstructed Meyer lemon and bergamot tart, candied finger lime pearls, Margalla wild honey sorbet, and 24-karat gold leaf.",
-    ingredients: ["Meyer Lemon", "Bergamot", "Finger Lime", "Margalla Wild Honey", "Edible Gold"],
-    price: 4200,
-    imageUrl: IMAGES.celestialCitrus,
-    dietary: ['vegetarian', 'chef-signature'],
-    origin: "Swat Citrus Orchards",
-    winePairing: {
-      name: "Golden Botrytis Dessert Nectar",
-      vintage: "2018",
-      region: "Estate Sommelier Cellar",
-      note: "Liquid honeyed silk with vibrant acidity that levitates the citrus notes."
-    }
-  }
-];
-
-export const FULL_MENU_ITEMS: MenuItem[] = [
-  ...CHEF_FEATURED_DISHES,
-  {
-    id: 'turbot-majestique',
-    name: "Golden Turbot Majestique",
-    frenchName: "Wild Line-Caught Turbot",
-    category: 'plat',
-    description: "Wild roasted Atlantic turbot, smoked bone marrow reduction, braised baby leeks, and saffron emulsion.",
-    ingredients: ["Wild Turbot", "Smoked Marrow", "Baby Leeks", "Saffron", "Herbal Essence"],
-    price: 11500,
-    imageUrl: IMAGES.turbotDish,
-    dietary: ['pescatarian', 'gluten-free'],
-    origin: "Artisanal Deep Sea Catch",
-    winePairing: {
-      name: "Grand Reserve White Blend",
-      vintage: "2020",
-      region: "Estate Cellar",
-      note: "Voluptuous, creamy oak weight harmonizing with roasted bone marrow."
-    }
-  },
-  {
-    id: 'wagyu-a5',
-    name: "A5 Miyazaki Wagyu Rossini",
-    frenchName: "Seared A5 Wagyu & Black Garlic",
-    category: 'plat',
-    description: "Seared Miyazaki A5 Tenderloin, pan-seared rich reduction, black garlic jus, and pomme soufflé cylinder.",
-    ingredients: ["Miyazaki A5 Wagyu", "Black Garlic", "Truffle Jus", "Crisp Potato Cylinder"],
-    price: 16500,
+    id: 'beef-seekh-kebab',
+    name: "Royal Charcoal Beef Seekh Kebab",
+    subName: "Charbroiled Spiced Beef Skewers",
+    category: 'pakistani',
+    cuisine: 'pakistani',
+    description: "Hand-minced prime sirloin beef marinated overnight with raw papaya, green herbs, and ground roasted spices, charbroiled over hot coals.",
+    ingredients: ["Prime Sirloin Beef", "Raw Papaya", "Green Coriander", "Cumin Seeds", "Charcoal Smoke"],
+    price: 2800,
     imageUrl: IMAGES.wagyuBeef,
-    dietary: ['chef-signature'],
-    origin: "Miyazaki Prefecture & Artisanal Import",
+    dietary: ['halal'],
+    origin: "Peshawari Grill Masters",
     winePairing: {
-      name: "Vintage Premier Cabernet Sauvignon",
-      vintage: "2016",
-      region: "Private Cellar Vault",
-      note: "Silky tannins, violet floral aromatics, and velvet depth to cut through rich fat."
+      name: "Smoked Plum & Tamarind Fizz",
+      vintage: "Fresh",
+      region: "NK Craft Bar",
+      note: "Tangy tamarind cutting through juicy charbroiled beef."
     }
   },
   {
-    id: 'celeriac-truffle-bake',
-    name: "Celeriac & Black Diamond Truffle",
-    frenchName: "Salt-Roasted Celeriac Root",
-    category: 'plat',
-    description: "Whole salt-baked root with caramelized onion reduction, shaved Winter Black Truffle, and smoked chive oil.",
-    ingredients: ["Salt-baked Celeriac", "Winter Truffle", "Caramelized Onion", "Chive Oil"],
-    price: 7800,
+    id: 'kung-pao-chicken',
+    name: "Kung Pao Chicken Imperial",
+    subName: "Spiced Wok Chicken & Roasted Peanuts",
+    category: 'chinese',
+    cuisine: 'chinese',
+    description: "Succulent diced chicken breast stir-fried with crunchy roasted peanuts, bell peppers, scallions, and dried chilies in a rich garlic-soy glaze.",
+    ingredients: ["Chicken Breast", "Roasted Peanuts", "Bell Peppers", "Sichuan Chili Paste", "Garlic Soy"],
+    price: 2900,
+    imageUrl: IMAGES.turbotDish,
+    dietary: ['halal'],
+    origin: "Sichuan Wok Kitchen",
+    winePairing: {
+      name: "Sparkling Lychee Infusion",
+      vintage: "2024",
+      region: "NK Bar",
+      note: "Sweet floral lychee harmonizing with crunchy roasted peanuts and chili."
+    }
+  },
+  {
+    id: 'beef-nihari-shahi',
+    name: "Mughlai Beef Nihari",
+    subName: "Overnight Slow-Cooked Stew",
+    category: 'pakistani',
+    cuisine: 'pakistani',
+    description: "Slow-cooked tender beef shank stewed overnight in a velvety bone-marrow sauce with fried golden onions, fresh ginger, lemon, and tandoori naan.",
+    ingredients: ["Beef Shank", "Bone Marrow Sauce", "Garam Masala", "Fresh Ginger", "Lemon", "Tandoori Naan"],
+    price: 3400,
     imageUrl: IMAGES.celeriacDish,
-    dietary: ['vegetarian', 'gluten-free'],
-    origin: "Islamabad Foothills Organic Estate",
+    dietary: ['chef-signature', 'halal'],
+    origin: "Old City Royal Heritage",
     winePairing: {
-      name: "Rhône Valley Style White Reserve",
-      vintage: "2019",
-      region: "Master Cellar",
-      note: "Hazelnut notes and honeyed complexity matching the root caramel."
+      name: "Warm Spiced Chai Elixir",
+      vintage: "Brewed Daily",
+      region: "NK Tea Cellar",
+      note: "Deep cardamom tea aroma rounding out the rich marrow sauce."
     }
   },
   {
-    id: 'scallop-veloute',
-    name: "Pan-Seared Scallop in Jade Emulsion",
-    frenchName: "Herb Coulis & Crisp Radish",
-    category: 'entree',
-    description: "Seared sea scallop resting on green herb coulis, crisp radish ribbons, and verbena-scented oil.",
-    ingredients: ["Scallop", "Sorrel", "Parsley Coulis", "Verbena", "Radish"],
-    price: 7200,
-    imageUrl: IMAGES.scallopEmulsion,
-    dietary: ['pescatarian', 'gluten-free'],
-    origin: "Fresh Arabian Sea Catch",
+    id: 'chow-mein-special',
+    name: "Special Prawn & Chicken Chow Mein",
+    subName: "Wok-Tossed Egg Noodles",
+    category: 'chinese',
+    cuisine: 'chinese',
+    description: "Fresh egg noodles wok-tossed on high flame with juicy prawns, shredded chicken breast, snow peas, carrots, scallions, and sesame soy sauce.",
+    ingredients: ["Egg Noodles", "Juicy Prawns", "Shredded Chicken", "Snow Peas", "Sesame Soy Sauce"],
+    price: 2500,
+    imageUrl: IMAGES.heroScallop,
+    dietary: ['halal'],
+    origin: "Cantonese Wok Masters",
     winePairing: {
-      name: "Single Vineyard Sauvignon",
-      vintage: "2021",
-      region: "Estate Vault",
-      note: "Laser-focused herbal purity and intense limestone minerality."
+      name: "Chilled Green Tea Tonic",
+      vintage: "Fresh",
+      region: "NK Bar",
+      note: "Clean herbal finish accompanying delicate wok-charred noodles."
     }
   },
   {
-    id: 'chocolate-sphere-lumina',
-    name: "Lumina Dark Chocolate Sphere",
-    frenchName: "72% Dark Chocolate & Coffee Core",
+    id: 'halwa-puri-lahori',
+    name: "Lahori Chana & Halwa Puri Platter",
+    subName: "Heritage Breakfast & Gourmet Brunch",
+    category: 'pakistani',
+    cuisine: 'pakistani',
+    description: "Golden crisp puffed puris served with spicy chickpea curry, sweet saffron suji halwa, sour mango pickle, and spiced potato aloo bhujia.",
+    ingredients: ["Puffed Puris", "Spiced Chickpea Curry", "Sweet Saffron Halwa", "Aloo Bhujia", "Mango Pickle"],
+    price: 1800,
+    imageUrl: IMAGES.celestialCitrus,
+    dietary: ['vegetarian', 'halal'],
+    origin: "Lahori Gourmet Heritage",
+    winePairing: {
+      name: "Cardamom Doodh Patti Lassi",
+      vintage: "Fresh",
+      region: "NK Kitchens",
+      note: "Sweet velvety lassi pairing delightfully with hot puris and halwa."
+    }
+  },
+  {
+    id: 'shahi-phirni',
+    name: "Kashmiri Shahi Phirni",
+    subName: "Saffron & Pistachio Pudding",
     category: 'dessert',
-    description: "Handcrafted 72% Valrhona Guanaja chocolate sphere, molten roasted coffee core, gold leaf crisp, and hazelnut praliné.",
-    ingredients: ["72% Dark Chocolate", "Roasted Artisanal Coffee", "Praliné", "Edible Gold"],
-    price: 3800,
+    cuisine: 'pakistani',
+    description: "Traditional creamy ground basmati rice pudding infused with pure Spanish saffron, green cardamom, kewra water, and crushed pistachios in clay bowls.",
+    ingredients: ["Basmati Rice", "Whole Milk", "Spanish Saffron", "Cardamom", "Pistachios", "Silver Leaf"],
+    price: 1200,
     imageUrl: IMAGES.chocolateSphere,
-    dietary: ['vegetarian'],
-    origin: "Valrhona & Artisanal Roastery",
-    winePairing: {
-      name: "Aged Single Vintage Port",
-      vintage: "2010",
-      region: "Sommelier Cellar",
-      note: "Toffee, dried fig, and rich mocha undertones that complement dark cacao."
-    }
+    dietary: ['vegetarian', 'halal'],
+    origin: "Kashmiri Heritage Desserts"
+  },
+  {
+    id: 'mango-sago-dessert',
+    name: "Mango Sago Coconut Cream",
+    subName: "Chilled Mango Tapioca Nectar",
+    category: 'dessert',
+    cuisine: 'chinese',
+    description: "Chilled sweet Chaunsa mango puree layered with tender tapioca sago pearls, diced fresh mango, and velvety coconut cream.",
+    ingredients: ["Chaunsa Mango", "Tapioca Sago Pearls", "Coconut Cream", "Diced Mango Cubes"],
+    price: 1400,
+    imageUrl: IMAGES.celestialCitrus,
+    dietary: ['vegetarian', 'gluten-free', 'halal'],
+    origin: "Asian Tropical Sweets"
   }
 ];
 
 export const TASTING_MENUS: TastingMenu[] = [
   {
     id: 'grand-eloquence',
-    title: "The Grand L'ÉLOQUENCE Experience",
-    frenchTitle: "8-Course Signature Gastronomy Journey",
+    title: "The Grand NK Foods Signature Experience",
+    subTitle: "8-Course Gourmet Fusion & Heritage Journey",
     coursesCount: 8,
     pricePerPerson: 28000,
     winePairingPrice: 14000,
-    description: "An immersive 8-course gastronomic symphony curating Chef Julian Vane's rarest discoveries of land, sea, and mountain soil.",
+    description: "An immersive 8-course culinary symphony curating Chef Julian Vane's finest creations across Pakistani, Chinese, and International fine dining.",
     courses: [
       {
         courseNumber: 1,
-        dishName: "Amuse-Bouche of Sea & Forest",
-        frenchName: "Welcoming Starter",
-        description: "Crisp tapioca tile with sea urchin foam and pine needle oil.",
-        wineMatch: "Vintage Sparkling Cuvee 2018"
+        dishName: "Amuse-Bouche of Sea & Mountain",
+        subName: "Welcoming Starter",
+        description: "Steamed Prawn Dim Sum with chili pearls and pine needle infusion.",
+        wineMatch: "Sparkling Lychee Tonic"
       },
       {
         courseNumber: 2,
         dishName: "Symphony of the Earth",
-        frenchName: "Earth & Truffle",
+        subName: "Earth & Truffle",
         description: "Salt-baked celeriac root, black truffle emulsion, hazelnut crunch.",
-        wineMatch: "Vintage Reserve Chardonnay 2021"
+        wineMatch: "Vintage Reserve White 2021"
       },
       {
         courseNumber: 3,
         dishName: "Maritime Whisper",
-        frenchName: "Scallops & Caviar",
+        subName: "Pan-Seared Scallops",
         description: "Pan-seared diver scallop, sea lettuce velvet, Oscietra caviar pearls.",
-        wineMatch: "Crisp Mineral Sauvignon Blanc 2022"
+        wineMatch: "Crisp Mineral Beverage 2022"
       },
       {
         courseNumber: 4,
-        dishName: "Seared Glazed Artisanal Delicacy",
-        frenchName: "Fruit Reduction & Brioche",
-        description: "Seared delicate pairing with wild berry reduction and toasted brioche cloud.",
-        wineMatch: "Late Harvest Dessert Nectar 2019"
+        dishName: "Royal Beef Seekh Kebab",
+        subName: "Charcoal Charred Skewer",
+        description: "Minced prime sirloin marinated with green herbs and roasted spices over coals.",
+        wineMatch: "Smoked Tamarind Fizz"
       },
       {
         courseNumber: 5,
-        dishName: "Golden Turbot Majestique",
-        frenchName: "Wild Roasted Turbot",
-        description: "Atlantic turbot roasted on the bone, smoked marrow, saffron reduction.",
-        wineMatch: "Grand Reserve White Blend 2020"
+        dishName: "Sichuan Fiery Wagyu Beef",
+        subName: "Wok-Seared Peppercorn Beef",
+        description: "Sichuan peppercorn glazed Wagyu beef with scallions and dark soy glaze.",
+        wineMatch: "Jasmine Tea Nectar"
       },
       {
         courseNumber: 6,
-        dishName: "A5 Miyazaki Wagyu Rossini",
-        frenchName: "Miyazaki Beef & Truffle Jus",
-        description: "Miyazaki A5 tenderloin, black garlic jus, pomme soufflé cylinder.",
-        wineMatch: "Vintage Premier Cabernet Sauvignon 2016"
+        dishName: "Royal Mutton Karahi",
+        subName: "Clay Wok Heritage Curry",
+        description: "Tender mountain mutton cooked in cast iron wok with tomatoes, ginger, and desi ghee.",
+        wineMatch: "Spiced Mint Cooler"
       },
       {
         courseNumber: 7,
-        dishName: "Pre-Dessert Herbal Infusion",
-        frenchName: "Rosemary & Citrus Granita",
+        dishName: "Pre-Dessert Rosemary Infusion",
+        subName: "Rosemary & Lime Granita",
         description: "Wild rosemary granita, kaffir lime pearls, blossom honey droplets.",
-        wineMatch: "Cleansing Palate Infusion"
+        wineMatch: "Cleansing Palate Elixir"
       },
       {
         courseNumber: 8,
-        dishName: "Celestial Citrus & Chocolate Lumina",
-        frenchName: "Citrus Tart & Dark Chocolate Sphere",
-        description: "Duo of Meyer lemon tart and 72% molten chocolate sphere with 24k gold leaf.",
-        wineMatch: "Aged Single Vintage Reserve / Port 2010"
+        dishName: "Kashmiri Shahi Phirni & Mango Sago",
+        subName: "Grand Heritage Dessert Duo",
+        description: "Duo of saffron pistachio phirni and chilled mango sago coconut cream with edible silver leaf.",
+        wineMatch: "Cardamom Chai Reserve"
       }
     ]
   },
   {
     id: 'seasonal-flora',
-    title: "Flora & Terroir (Vegetarian Tasting)",
-    frenchTitle: "6-Course Botanical & Garden Tasting",
+    title: "Botanical & Herb Garden Tasting",
+    subTitle: "6-Course Vegetarian & Organic Tasting",
     coursesCount: 6,
     pricePerPerson: 22000,
     winePairingPrice: 11000,
-    description: "A celebrating tribute to organic micro-farms in the Margalla Hills, wild mountain mushrooms, heirloom tubers, and herbal extracts.",
+    description: "A celebrating tribute to organic micro-farms in the Margalla Hills, wild mountain mushrooms, heirloom tubers, and fresh botanical teas.",
     courses: [
       {
         courseNumber: 1,
         dishName: "Garden Blossom Infusion",
-        frenchName: "Wild Herb Consommé",
+        subName: "Wild Herb Consommé",
         description: "Clarified vegetable broth steeped with lemon verbena, chervil, and gold leaf.",
-        wineMatch: "Grand Reserve Dry Riesling 2020"
+        wineMatch: "Dry Riesling Reserve 2020"
       },
       {
         courseNumber: 2,
         dishName: "Symphony of Celeriac",
-        frenchName: "Celeriac & Black Truffle",
+        subName: "Celeriac & Black Truffle",
         description: "Salt-baked root, black winter truffle emulsion, hazelnut crisp.",
-        wineMatch: "Reserve Chardonnay 2021"
+        wineMatch: "Reserve White 2021"
       },
       {
         courseNumber: 3,
         dishName: "Morel Mushroom Tartlet",
-        frenchName: "Wild Mountain Morels",
+        subName: "Wild Mountain Morels",
         description: "Wild spring morels glazed with herbal glaze, smoked butter, mountain cheese cloud.",
-        wineMatch: "Artisanal Aged White Reserve 2018"
+        wineMatch: "Artisanal White Reserve 2018"
       },
       {
         courseNumber: 4,
         dishName: "Charred Heirloom Baby Artichoke",
-        frenchName: "Roasted Artichoke & Shallot",
+        subName: "Roasted Artichoke & Shallot",
         description: "Herbal glaze, pine nut emulsion, pickled shallot blossoms.",
         wineMatch: "Estate White Blend 2021"
       },
       {
         courseNumber: 5,
-        dishName: "Artisanal Aged Farmhouse Cheeses",
-        frenchName: "Local & Imported Cheese Selection",
-        description: "Selection of aged cheeses served with local raw honeycomb and crisp lavash.",
-        wineMatch: "Grand Vintage Red 2017"
+        dishName: "Halwa Puri & Chana Gourmet Platter",
+        subName: "Heritage Pakistani Delicacy",
+        description: "Crispy puris with chickpea curry, saffron halwa, and mango pickle.",
+        wineMatch: "Cardamom Lassi"
       },
       {
         courseNumber: 6,
-        dishName: "Celestial Citrus Symphony",
-        frenchName: "Citrus & Bergamot Sorbet",
-        description: "Deconstructed citrus, bergamot sorbet, gold leaf.",
-        wineMatch: "Golden Botrytis Dessert Nectar 2018"
+        dishName: "Mango Sago Coconut Cream",
+        subName: "Tropical Mango Nectar",
+        description: "Deconstructed Chaunsa mango, tapioca sago pearls, gold leaf.",
+        wineMatch: "Golden Dessert Nectar"
       }
     ]
   }
@@ -310,7 +410,7 @@ export const SUPPLIERS: SupplierPartner[] = [
     id: 'arabian-seafood',
     name: "Coastal Arabian Sea Harvest",
     location: "Arabian Sea Coast",
-    produce: "Hand-Dived Scallops & Wild Turbot",
+    produce: "Hand-Dived Scallops & Fresh Seafood",
     description: "Sustainable artisanal fisheries delivering wild caught sea produce daily in temperature-controlled transport.",
     imageUrl: IMAGES.maritimeWhisper
   },
@@ -338,7 +438,7 @@ export const REVIEWS: Review[] = [
     author: "International Dining Review 2024",
     source: "Inspector's Choice",
     rating: 5,
-    quote: "Julian Vane operates at the absolute peak of contemporary fine dining in F-6 Islamabad. Every plate is an awe-inspiring union of technical perfection and poetic restraint.",
+    quote: "NK Foods operates at the absolute peak of contemporary fine dining in F-6 Islamabad. Every plate is an awe-inspiring union of technical perfection and rich flavor balance.",
     date: "November 2024"
   },
   {
@@ -346,7 +446,7 @@ export const REVIEWS: Review[] = [
     author: "Asian Culinary Excellence",
     source: "Top Destination Islamabad",
     rating: 5,
-    quote: "L'ÉLOQUENCE redefines luxury dining in Pakistan. Silence, elegant architecture, and flavor harmonize into an unforgettable 3-hour journey.",
+    quote: "NK Foods redefines luxury dining in Pakistan. The fusion of authentic Pakistani specialties, master Chinese dishes, and international haute cuisine harmonizes into an unforgettable journey.",
     date: "October 2024"
   },
   {
@@ -354,7 +454,7 @@ export const REVIEWS: Review[] = [
     author: "The Capital Gourmet",
     source: "Islamabad Food & Lifestyle",
     rating: 5,
-    quote: "The Maritime Whisper dish alone merits a trip across the city. A masterclass in texture, acidity, and raw emotional resonance.",
+    quote: "The Royal Mutton Karahi and Sichuan Wagyu Beef alone merit a trip across the city. Instant email confirmations to manager jhonharper57@gmail.com make booking effortless.",
     date: "September 2024"
   }
 ];

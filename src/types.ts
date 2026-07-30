@@ -3,13 +3,15 @@ export type PageView = 'home' | 'menu' | 'reservations' | 'story' | 'events';
 export interface MenuItem {
   id: string;
   name: string;
-  frenchName: string;
-  category: 'tasting' | 'entree' | 'plat' | 'dessert' | 'wine';
+  subName?: string;
+  frenchName?: string;
+  category: 'tasting' | 'entree' | 'plat' | 'dessert' | 'wine' | 'pakistani' | 'chinese';
+  cuisine?: 'pakistani' | 'chinese' | 'international' | 'signature';
   description: string;
   ingredients: string[];
   price: number;
   imageUrl: string;
-  dietary: ('vegetarian' | 'pescatarian' | 'gluten-free' | 'chef-signature')[];
+  dietary: ('vegetarian' | 'pescatarian' | 'gluten-free' | 'chef-signature' | 'halal')[];
   winePairing?: {
     name: string;
     vintage: string;
@@ -23,7 +25,8 @@ export interface MenuItem {
 export interface TastingMenu {
   id: string;
   title: string;
-  frenchTitle: string;
+  subTitle?: string;
+  frenchTitle?: string;
   coursesCount: number;
   pricePerPerson: number;
   winePairingPrice: number;
@@ -31,7 +34,8 @@ export interface TastingMenu {
   courses: {
     courseNumber: number;
     dishName: string;
-    frenchName: string;
+    subName?: string;
+    frenchName?: string;
     description: string;
     wineMatch: string;
   }[];

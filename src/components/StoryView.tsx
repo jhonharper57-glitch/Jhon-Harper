@@ -63,10 +63,10 @@ export const StoryView: React.FC<StoryViewProps> = ({ setActiveView }) => {
             30 Years of Uncompromising Excellence
           </h2>
           <p className="text-xs sm:text-sm text-[#a09e99] font-sans-montserrat leading-relaxed font-light">
-            Located in Sector F-6 Islamabad, L'ÉLOQUENCE was established with a singular vision: to liberate haute cuisine from heavy excess, allowing natural local and international ingredients to speak with unadorned clarity.
+            Located in Sector F-6 Islamabad, NK Foods was established with a singular vision: to elevate dining into a harmonious celebration of authentic Pakistani heritage, master Chinese wok creations, and contemporary fine dining.
           </p>
           <p className="text-xs text-[#8a8883] font-sans-montserrat leading-relaxed">
-            In 2024, after a complete architectural restyling, our flagship F-6 dining room now features minimalist hand-carved limestone, warm oak paneling, and acoustic isolation designed to foster pure sensory contemplation.
+            In 2024, after a complete architectural restyling, our flagship F-6 dining room now features minimalist hand-carved limestone, warm oak paneling, and private garden salons designed to foster pure culinary enjoyment.
           </p>
         </div>
       </section>
@@ -169,7 +169,7 @@ export const StoryView: React.FC<StoryViewProps> = ({ setActiveView }) => {
             Exclusive Invitation
           </span>
           <h2 className="font-serif-playfair text-3xl font-bold text-[#e0ded8]">
-            Join the L'ÉLOQUENCE Inner Circle
+            Join the NK Foods Gourmet Club
           </h2>
           <p className="text-xs text-[#a09e99] font-sans-montserrat leading-relaxed">
             Subscribers receive private priority seating releases, seasonal tasting menu previews, and invitations to exclusive sommelier wine dinners.

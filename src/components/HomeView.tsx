@@ -41,7 +41,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ setActiveView, onSelectDish 
           </h1>
 
           <p className="max-w-2xl mx-auto font-sans-montserrat text-xs sm:text-sm md:text-base text-[#a09e99] tracking-wider leading-relaxed font-light">
-            A transcendent culinary journey where French heritage meets contemporary artistry. Curated daily by Executive Chef Julian Vane.
+            A transcendent culinary journey celebrating authentic Pakistani royal heritage, master Chinese wok specialties, and refined international fine dining.
           </p>
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
@@ -58,7 +58,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ setActiveView, onSelectDish 
               onClick={() => setActiveView('menu')}
               className="w-full sm:w-auto px-8 py-4 bg-transparent hover:bg-[#e0ded8]/10 text-[#e0ded8] border border-[#c5a059]/40 font-sans-montserrat text-xs tracking-[0.25em] font-medium uppercase rounded-sm transition-all duration-300 flex items-center justify-center gap-3 cursor-pointer"
             >
-              <span>Explore La Carte</span>
+              <span>Explore Pakistani & Chinese Menu</span>
             </button>
           </div>
 
@@ -208,7 +208,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ setActiveView, onSelectDish 
                   {/* Card Info */}
                   <div className="p-6 space-y-3">
                     <span className="font-serif-cormorant italic text-sm text-[#c5a059]">
-                      {dish.frenchName}
+                      {dish.subName || dish.frenchName}
                     </span>
                     <h3 className="font-serif-playfair text-xl font-bold text-[#e0ded8] group-hover:text-[#c5a059] transition-colors">
                       {dish.name}

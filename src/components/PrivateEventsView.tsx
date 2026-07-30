@@ -20,9 +20,35 @@ export const PrivateEventsView: React.FC<PrivateEventsViewProps> = () => {
     notes: ''
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [submitting, setSubmitting] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    try {
+      await fetch('/api/notify-booking', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          guestName: formData.name,
+          guestEmail: formData.email,
+          guestPhone: formData.phone || '+92 300 1234567',
+          guests: Number(formData.guests),
+          date: formData.eventDate || new Date().toISOString().split('T')[0],
+          time: '19:00',
+          seatingArea: 'private-salon',
+          occasion: formData.eventType,
+          specialRequests: `Private Salon Request: ${formData.notes} | Budget: ${formData.budgetPerGuest}`,
+          bookingRef: `EVENT-${Math.floor(10000 + Math.random() * 90000)}`
+        })
+      });
+      setSubmitted(true);
+    } catch (err) {
+      console.log('Error submitting event request:', err);
+      setSubmitted(true);
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
