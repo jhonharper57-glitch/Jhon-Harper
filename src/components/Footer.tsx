@@ -63,7 +63,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView }) => {
               "Where pure flavor transcends time and stillness becomes art."
             </p>
             <p className="text-xs text-[#8a8883] leading-relaxed font-sans-montserrat pr-4">
-              Located in the heart of Paris's historic Place Vendôme district, L'ÉLOQUENCE delivers an unparalleled haute gastronomy journey led by Executive Chef Julian Vane.
+              Located in the heart of Islamabad's vibrant F-6 Markaz sector, L'ÉLOQUENCE delivers an unparalleled haute gastronomy journey led by Executive Chef Julian Vane.
             </p>
             <div className="flex items-center gap-4 pt-2">
               <a href="#instagram" className="w-9 h-9 rounded-full border border-[#c5a059]/30 flex items-center justify-center text-[#c5a059] hover:bg-[#c5a059] hover:text-[#0b0c10] transition-colors">
@@ -83,7 +83,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView }) => {
             <div className="space-y-3 text-xs">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#c5a059] shrink-0 mt-0.5" />
-                <span>14 Rue de la Paix, 75002 Paris, France</span>
+                <span>Block B, F-6 Markaz, Sector F-6, Islamabad, Pakistan</span>
               </div>
               <div className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 text-[#c5a059] shrink-0 mt-0.5" />
@@ -170,7 +170,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView }) => {
 
         {/* Bottom Copyright */}
         <div className="pt-8 border-t border-[#2a2c35]/40 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#6e6c67] gap-4">
-          <p>© {new Date().getFullYear()} L'ÉLOQUENCE Restaurant Paris. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} L'ÉLOQUENCE Restaurant Islamabad. All Rights Reserved.</p>
           <div className="flex items-center space-x-6">
             <span className="hover:text-[#a09e99] cursor-pointer">Dress Code Policy: Smart Elegant</span>
             <span className="hover:text-[#a09e99] cursor-pointer">Privacy Notice</span>

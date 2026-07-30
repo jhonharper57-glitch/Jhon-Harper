@@ -40,7 +40,7 @@ export const ReservationsView: React.FC<ReservationsViewProps> = ({ setActiveVie
       {/* Page Header */}
       <div className="text-center max-w-3xl mx-auto space-y-4">
         <span className="text-xs font-sans-montserrat tracking-[0.3em] text-[#c5a059] uppercase font-semibold">
-          Place Vendôme • Paris
+          F-6 Markaz • Islamabad
         </span>
         <h1 className="font-serif-playfair text-4xl sm:text-6xl font-bold text-[#e0ded8]">
           Secure Your <span className="gold-gradient-text italic font-serif-cormorant">Table</span>
@@ -177,10 +177,10 @@ export const ReservationsView: React.FC<ReservationsViewProps> = ({ setActiveVie
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {[
-                  { id: 'reserve', title: 'Reserve Grand Vintage Pairing', price: '+€220 / guest', note: 'Curated 1990-2010 Grand Crus.' },
-                  { id: 'classic', title: 'Classic Terroir Pairing', price: '+€170 / guest', note: 'Regional French iconic estates.' },
-                  { id: 'botanical', title: 'Botanical Non-Alcoholic Pairing', price: '+€110 / guest', note: 'House-steeped herbal extracts.' },
-                  { id: 'none', title: 'A La Carte Wine Ordering', price: 'Order on arrival', note: 'Browse the 1,800 bottle cellar.' },
+                  { id: 'reserve', title: 'Reserve Grand Vintage Pairing', price: '+Rs. 14,000 / guest', note: 'Curated 1990-2010 Grand Vintages.' },
+                  { id: 'classic', title: 'Classic Terroir Pairing', price: '+Rs. 10,000 / guest', note: 'Regional estate iconic pairings.' },
+                  { id: 'botanical', title: 'Botanical Non-Alcoholic Pairing', price: '+Rs. 6,000 / guest', note: 'House-steeped herbal extracts.' },
+                  { id: 'none', title: 'A La Carte Sommelier Ordering', price: 'Order on arrival', note: 'Browse the 1,800 bottle cellar.' },
                 ].map((wp) => (
                   <div
                     key={wp.id}
@@ -238,7 +238,7 @@ export const ReservationsView: React.FC<ReservationsViewProps> = ({ setActiveVie
                   <input
                     type="tel"
                     required
-                    placeholder="+33 6 12 34 56 78"
+                    placeholder="+92 300 1234567"
                     value={formData.guestPhone}
                     onChange={(e) => setFormData({ ...formData, guestPhone: e.target.value })}
                     className="w-full bg-[#181a22] border border-[#2a2c35] focus:border-[#c5a059] px-3.5 py-2.5 text-xs text-[#e0ded8] rounded-sm focus:outline-none"
@@ -296,22 +296,22 @@ export const ReservationsView: React.FC<ReservationsViewProps> = ({ setActiveVie
               <div className="relative h-48">
                 <img
                   src={IMAGES.mapBackground}
-                  alt="Paris Place Vendôme Location"
+                  alt="F-6 Islamabad Location"
                   className="w-full h-full object-cover filter brightness-75"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0f1015] via-transparent to-transparent"></div>
                 <div className="absolute bottom-3 left-4 flex items-center gap-2 text-[#c5a059]">
                   <MapPin className="w-4 h-4" />
-                  <span className="font-serif-playfair text-sm font-bold text-[#e0ded8]">Place Vendôme, Paris</span>
+                  <span className="font-serif-playfair text-sm font-bold text-[#e0ded8]">F-6 Markaz, Islamabad</span>
                 </div>
               </div>
 
               <div className="p-6 space-y-4 text-xs font-sans-montserrat">
-                <p className="text-[#a09e99]">14 Rue de la Paix, 75002 Paris, France</p>
+                <p className="text-[#a09e99]">Block B, F-6 Markaz, Sector F-6, Islamabad, Pakistan</p>
                 <div className="pt-2 border-t border-[#2a2c35] flex items-center justify-between text-[#8a8883]">
                   <span>Direct Line:</span>
-                  <a href="tel:+33142685500" className="text-[#c5a059] flex items-center gap-1">
-                    <Phone className="w-3 h-3" /> +33 1 42 68 55 00
+                  <a href="tel:+92512825500" className="text-[#c5a059] flex items-center gap-1">
+                    <Phone className="w-3 h-3" /> +92 51 282 5500
                   </a>
                 </div>
               </div>

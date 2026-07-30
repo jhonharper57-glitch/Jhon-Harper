@@ -32,7 +32,7 @@ export const StoryView: React.FC<StoryViewProps> = ({ setActiveView }) => {
           The Art of <span className="gold-gradient-text italic font-serif-cormorant">Stillness</span>
         </h1>
         <p className="text-xs sm:text-sm font-sans-montserrat text-[#a09e99] leading-relaxed font-light">
-          A story born in 1994 in Paris, refined over three decades to honor pure flavor, biodynamic soil, and poetic tranquility.
+          A story born in 1994, refined over three decades to honor pure flavor, organic soil, and poetic tranquility in F-6 Islamabad.
         </p>
       </div>
 
@@ -49,7 +49,7 @@ export const StoryView: React.FC<StoryViewProps> = ({ setActiveView }) => {
           <div className="hidden sm:block absolute -bottom-6 -right-6 w-48 h-48 rounded-sm overflow-hidden border-2 border-[#c5a059] shadow-2xl">
             <img
               src={IMAGES.vintageStore}
-              alt="Storefront 1994"
+              alt="Storefront"
               className="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-500"
             />
           </div>
@@ -57,16 +57,16 @@ export const StoryView: React.FC<StoryViewProps> = ({ setActiveView }) => {
 
         <div className="lg:col-span-5 space-y-6">
           <span className="text-xs font-sans-montserrat text-[#c5a059] uppercase tracking-widest font-semibold">
-            EST. 1994 • PLACE VENDÔME
+            EST. 1994 • SECTOR F-6 ISLAMABAD
           </span>
           <h2 className="font-serif-playfair text-3xl font-bold text-[#e0ded8]">
             30 Years of Uncompromising Excellence
           </h2>
           <p className="text-xs sm:text-sm text-[#a09e99] font-sans-montserrat leading-relaxed font-light">
-            Founded in a historic 18th-century private mansion, L'ÉLOQUENCE was established with a singular vision: to liberate haute cuisine from heavy sauces and theatrical excess, allowing natural flavors to speak with unadorned clarity.
+            Located in Sector F-6 Islamabad, L'ÉLOQUENCE was established with a singular vision: to liberate haute cuisine from heavy excess, allowing natural local and international ingredients to speak with unadorned clarity.
           </p>
           <p className="text-xs text-[#8a8883] font-sans-montserrat leading-relaxed">
-            In 2024, after a complete architectural restyling by acclaimed Parisian designer Camille Laurent, the dining room now features minimalist hand-carved limestone, warm oak paneling, and acoustic isolation designed to foster pure sensory contemplation.
+            In 2024, after a complete architectural restyling, our flagship F-6 dining room now features minimalist hand-carved limestone, warm oak paneling, and acoustic isolation designed to foster pure sensory contemplation.
           </p>
         </div>
       </section>
@@ -123,7 +123,7 @@ export const StoryView: React.FC<StoryViewProps> = ({ setActiveView }) => {
             Farm to Table <span className="gold-gradient-text italic font-serif-cormorant">Commitment</span>
           </h2>
           <p className="text-xs text-[#a09e99] font-sans-montserrat">
-            We work exclusively with small independent growers, divers, and heritage foragers across France.
+            We work exclusively with small independent growers, organic mountain estates, and heritage foragers across Pakistan.
           </p>
         </div>
 

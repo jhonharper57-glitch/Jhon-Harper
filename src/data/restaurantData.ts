@@ -27,55 +27,55 @@ export const CHEF_FEATURED_DISHES: MenuItem[] = [
   {
     id: 'symphony-earth',
     name: "Symphony of the Earth",
-    frenchName: "Symphonie de la Terre",
+    frenchName: "Baked Celeriac & Black Truffle",
     category: 'entree',
-    description: "Salt-baked celeriac root, black Périgord truffle emulsion, toasted hazelnut crunch, and hand-gathered wood sorrel.",
-    ingredients: ["Celeriac", "Black Périgord Truffle", "Hazelnuts", "Wood Sorrel", "Aged Butter"],
-    price: 68,
+    description: "Salt-baked celeriac root, black winter truffle emulsion, toasted hazelnut crunch, and hand-gathered wild sorrel.",
+    ingredients: ["Celeriac", "Black Truffle", "Hazelnuts", "Wild Sorrel", "Aged Butter"],
+    price: 6500,
     imageUrl: IMAGES.symphonyEarth,
     dietary: ['vegetarian', 'chef-signature'],
-    origin: "Dordogne & Piedmont",
+    origin: "Swat Valley & Margalla Foothills",
     winePairing: {
-      name: "Meursault 1er Cru 'Les Charmes'",
-      vintage: "2019",
-      region: "Domaine Roulot, Burgundy",
+      name: "Vintage Reserve Chardonnay",
+      vintage: "2021",
+      region: "Estate Reserve Cellar",
       note: "Rich minerality with toasted almond finish complementing the earthy truffle notes."
     }
   },
   {
     id: 'maritime-whisper',
     name: "Maritime Whisper",
-    frenchName: "Chuchotement Maritime",
+    frenchName: "Pan-Seared Scallops & Caviar",
     category: 'entree',
-    description: "Pan-seared Brittany diver scallop, wild sea lettuce velvet, Oscietra caviar pearls, and citrus-infused sea foam.",
-    ingredients: ["Brittany Scallops", "Oscietra Caviar", "Sea Lettuce", "Yuzu Foam", "Samphire"],
-    price: 85,
+    description: "Pan-seared diver scallops, wild sea lettuce velvet, Oscietra caviar pearls, and citrus-infused sea foam.",
+    ingredients: ["Diver Scallops", "Oscietra Caviar", "Sea Lettuce", "Yuzu Foam", "Samphire"],
+    price: 8500,
     imageUrl: IMAGES.maritimeWhisper,
     dietary: ['pescatarian', 'chef-signature', 'gluten-free'],
-    origin: "Saint-Brieuc Bay",
+    origin: "Coastal Arabian Sea Harvest",
     winePairing: {
-      name: "Chablis Grand Cru 'Les Clos'",
-      vintage: "2020",
-      region: "Domaine Dauvissat, Burgundy",
+      name: "Crisp Mineral Sauvignon Blanc",
+      vintage: "2022",
+      region: "Private Sommelier Cellar",
       note: "Razor-sharp salinity and flinty backbone that mirrors the sea lettuce and caviar."
     }
   },
   {
     id: 'celestial-citrus',
     name: "Celestial Citrus",
-    frenchName: "Agrumes Célestes",
+    frenchName: "Bergamot Tart & Burnt Honey Sorbet",
     category: 'dessert',
-    description: "Deconstructed Meyer lemon and bergamot tart, candied finger lime pearls, burnt honey sorbet, and 24-karat gold leaves.",
-    ingredients: ["Meyer Lemon", "Bergamot", "Finger Lime", "Provencal Honey", "Edible Gold"],
-    price: 42,
+    description: "Deconstructed Meyer lemon and bergamot tart, candied finger lime pearls, Margalla wild honey sorbet, and 24-karat gold leaf.",
+    ingredients: ["Meyer Lemon", "Bergamot", "Finger Lime", "Margalla Wild Honey", "Edible Gold"],
+    price: 4200,
     imageUrl: IMAGES.celestialCitrus,
     dietary: ['vegetarian', 'chef-signature'],
-    origin: "Menton Coast",
+    origin: "Swat Citrus Orchards",
     winePairing: {
-      name: "Château d'Yquem Sauternes",
-      vintage: "2015",
-      region: "Bordeaux, France",
-      note: "Liquid honeyed silk with vibrant botrytis acidity that levitates the citrus notes."
+      name: "Golden Botrytis Dessert Nectar",
+      vintage: "2018",
+      region: "Estate Sommelier Cellar",
+      note: "Liquid honeyed silk with vibrant acidity that levitates the citrus notes."
     }
   }
 ];
@@ -85,90 +85,90 @@ export const FULL_MENU_ITEMS: MenuItem[] = [
   {
     id: 'turbot-majestique',
     name: "Golden Turbot Majestique",
-    frenchName: "Turbot Sauvage de Ligne",
+    frenchName: "Wild Line-Caught Turbot",
     category: 'plat',
-    description: "Wild line-caught Atlantic turbot roasted on the bone, smoked bone marrow reduction, braised baby leeks, and saffron emulsion.",
-    ingredients: ["Wild Turbot", "Smoked Marrow", "Baby Leeks", "Saffron", "Noilly Prat"],
-    price: 110,
+    description: "Wild roasted Atlantic turbot, smoked bone marrow reduction, braised baby leeks, and saffron emulsion.",
+    ingredients: ["Wild Turbot", "Smoked Marrow", "Baby Leeks", "Saffron", "Herbal Essence"],
+    price: 11500,
     imageUrl: IMAGES.turbotDish,
     dietary: ['pescatarian', 'gluten-free'],
-    origin: "Coast of Brittany",
+    origin: "Artisanal Deep Sea Catch",
     winePairing: {
-      name: "Batard-Montrachet Grand Cru",
-      vintage: "2018",
-      region: "Domaine Leflaive",
+      name: "Grand Reserve White Blend",
+      vintage: "2020",
+      region: "Estate Cellar",
       note: "Voluptuous, creamy oak weight harmonizing with roasted bone marrow."
     }
   },
   {
     id: 'wagyu-a5',
     name: "A5 Miyazaki Wagyu Rossini",
-    frenchName: "Bœuf Wagyu A5 & Foie Gras Poêlé",
+    frenchName: "Seared A5 Wagyu & Black Garlic",
     category: 'plat',
-    description: "Seared Miyazaki A5 Tenderloin, pan-browned Hudson Valley foie gras, black garlic jus, and pomme soufflé cylinder.",
-    ingredients: ["Miyazaki A5 Wagyu", "Foie Gras", "Black Garlic", "Truffle Jus", "Kurobuta Pork Fat"],
-    price: 145,
+    description: "Seared Miyazaki A5 Tenderloin, pan-seared rich reduction, black garlic jus, and pomme soufflé cylinder.",
+    ingredients: ["Miyazaki A5 Wagyu", "Black Garlic", "Truffle Jus", "Crisp Potato Cylinder"],
+    price: 16500,
     imageUrl: IMAGES.wagyuBeef,
     dietary: ['chef-signature'],
-    origin: "Miyazaki Prefecture, Japan",
+    origin: "Miyazaki Prefecture & Artisanal Import",
     winePairing: {
-      name: "Château Margaux Premier Grand Cru",
-      vintage: "2012",
-      region: "Margaux, Bordeaux",
+      name: "Vintage Premier Cabernet Sauvignon",
+      vintage: "2016",
+      region: "Private Cellar Vault",
       note: "Silky tannins, violet floral aromatics, and velvet depth to cut through rich fat."
     }
   },
   {
     id: 'celeriac-truffle-bake',
     name: "Celeriac & Black Diamond Truffle",
-    frenchName: "Céleri-Rave Cuit en Croûte de Sel",
+    frenchName: "Salt-Roasted Celeriac Root",
     category: 'plat',
     description: "Whole salt-baked root with caramelized onion reduction, shaved Winter Black Truffle, and smoked chive oil.",
     ingredients: ["Salt-baked Celeriac", "Winter Truffle", "Caramelized Onion", "Chive Oil"],
-    price: 78,
+    price: 7800,
     imageUrl: IMAGES.celeriacDish,
     dietary: ['vegetarian', 'gluten-free'],
-    origin: "Loire Valley Organic Garden",
+    origin: "Islamabad Foothills Organic Estate",
     winePairing: {
-      name: "Hermitage Blanc 'Chante-Alouette'",
-      vintage: "2017",
-      region: "M. Chapoutier, Rhône",
-      note: "Waxy texture, hazelnut notes, and honeyed complexity matching the root caramel."
+      name: "Rhône Valley Style White Reserve",
+      vintage: "2019",
+      region: "Master Cellar",
+      note: "Hazelnut notes and honeyed complexity matching the root caramel."
     }
   },
   {
     id: 'scallop-veloute',
-    name: "Brittany Scallop in Jade Emulsion",
-    frenchName: "Coquille St-Jacques au Jus d'Herbes",
+    name: "Pan-Seared Scallop in Jade Emulsion",
+    frenchName: "Herb Coulis & Crisp Radish",
     category: 'entree',
     description: "Seared sea scallop resting on green herb coulis, crisp radish ribbons, and verbena-scented oil.",
     ingredients: ["Scallop", "Sorrel", "Parsley Coulis", "Verbena", "Radish"],
-    price: 72,
+    price: 7200,
     imageUrl: IMAGES.scallopEmulsion,
     dietary: ['pescatarian', 'gluten-free'],
-    origin: "English Channel",
+    origin: "Fresh Arabian Sea Catch",
     winePairing: {
-      name: "Sancerre 'Monts Damnés'",
+      name: "Single Vineyard Sauvignon",
       vintage: "2021",
-      region: "Pascal Cotat, Loire",
+      region: "Estate Vault",
       note: "Laser-focused herbal purity and intense limestone minerality."
     }
   },
   {
     id: 'chocolate-sphere-lumina',
     name: "Lumina Dark Chocolate Sphere",
-    frenchName: "Sphère de Chocolat Noir & Café Grand Cru",
+    frenchName: "72% Dark Chocolate & Coffee Core",
     category: 'dessert',
-    description: "Handcrafted 72% Valrhona Guanaja chocolate sphere, molten Ethiopian coffee core, gold leaf crisp, and hazelnut praliné.",
-    ingredients: ["72% Valrhona Guanaja", "Ethiopian Yirgacheffe Coffee", "Praliné", "Edible Gold"],
-    price: 38,
+    description: "Handcrafted 72% Valrhona Guanaja chocolate sphere, molten roasted coffee core, gold leaf crisp, and hazelnut praliné.",
+    ingredients: ["72% Dark Chocolate", "Roasted Artisanal Coffee", "Praliné", "Edible Gold"],
+    price: 3800,
     imageUrl: IMAGES.chocolateSphere,
     dietary: ['vegetarian'],
-    origin: "Valrhona Estate & Sidama",
+    origin: "Valrhona & Artisanal Roastery",
     winePairing: {
-      name: "Taylor Fladgate Very Old Single Harvest Port",
-      vintage: "1970",
-      region: "Douro Valley, Portugal",
+      name: "Aged Single Vintage Port",
+      vintage: "2010",
+      region: "Sommelier Cellar",
       note: "Toffee, dried fig, and rich mocha undertones that complement dark cacao."
     }
   }
@@ -177,121 +177,121 @@ export const FULL_MENU_ITEMS: MenuItem[] = [
 export const TASTING_MENUS: TastingMenu[] = [
   {
     id: 'grand-eloquence',
-    title: "The Grand L'Éloquence Experience",
-    frenchTitle: "Menu Dégustation L'Éloquence in 8 Actes",
+    title: "The Grand L'ÉLOQUENCE Experience",
+    frenchTitle: "8-Course Signature Gastronomy Journey",
     coursesCount: 8,
-    pricePerPerson: 380,
-    winePairingPrice: 220,
-    description: "An immersive 8-course gastronomic symphony curating Chef Julian Vane's rarest discoveries of land, sea, and forest.",
+    pricePerPerson: 28000,
+    winePairingPrice: 14000,
+    description: "An immersive 8-course gastronomic symphony curating Chef Julian Vane's rarest discoveries of land, sea, and mountain soil.",
     courses: [
       {
         courseNumber: 1,
         dishName: "Amuse-Bouche of Sea & Forest",
-        frenchName: "Éveil des Sens",
+        frenchName: "Welcoming Starter",
         description: "Crisp tapioca tile with sea urchin foam and pine needle oil.",
-        wineMatch: "Dom Pérignon Vintage 2013 Brut Champagne"
+        wineMatch: "Vintage Sparkling Cuvee 2018"
       },
       {
         courseNumber: 2,
         dishName: "Symphony of the Earth",
-        frenchName: "Symphonie de la Terre",
+        frenchName: "Earth & Truffle",
         description: "Salt-baked celeriac root, black truffle emulsion, hazelnut crunch.",
-        wineMatch: "Meursault 1er Cru 'Les Charmes' 2019"
+        wineMatch: "Vintage Reserve Chardonnay 2021"
       },
       {
         courseNumber: 3,
         dishName: "Maritime Whisper",
-        frenchName: "Chuchotement Maritime",
-        description: "Pan-seared Brittany scallop, sea lettuce velvet, Oscietra caviar pearls.",
-        wineMatch: "Chablis Grand Cru 'Les Clos' 2020"
+        frenchName: "Scallops & Caviar",
+        description: "Pan-seared diver scallop, sea lettuce velvet, Oscietra caviar pearls.",
+        wineMatch: "Crisp Mineral Sauvignon Blanc 2022"
       },
       {
         courseNumber: 4,
-        dishName: "Foie Gras Poêlé au Cassis",
-        frenchName: "Foie Gras Poêlé",
-        description: "Pan-seared duck liver with wild blackcurrant reduction and toasted brioche cloud.",
-        wineMatch: "Château Rieussec Sauternes 1er Grand Cru 2016"
+        dishName: "Seared Glazed Artisanal Delicacy",
+        frenchName: "Fruit Reduction & Brioche",
+        description: "Seared delicate pairing with wild berry reduction and toasted brioche cloud.",
+        wineMatch: "Late Harvest Dessert Nectar 2019"
       },
       {
         courseNumber: 5,
         dishName: "Golden Turbot Majestique",
-        frenchName: "Turbot Sauvage de Ligne",
+        frenchName: "Wild Roasted Turbot",
         description: "Atlantic turbot roasted on the bone, smoked marrow, saffron reduction.",
-        wineMatch: "Batard-Montrachet Grand Cru 2018"
+        wineMatch: "Grand Reserve White Blend 2020"
       },
       {
         courseNumber: 6,
         dishName: "A5 Miyazaki Wagyu Rossini",
-        frenchName: "Bœuf Wagyu A5 & Truffe Noire",
+        frenchName: "Miyazaki Beef & Truffle Jus",
         description: "Miyazaki A5 tenderloin, black garlic jus, pomme soufflé cylinder.",
-        wineMatch: "Château Margaux Premier Grand Cru Classé 2012"
+        wineMatch: "Vintage Premier Cabernet Sauvignon 2016"
       },
       {
         courseNumber: 7,
         dishName: "Pre-Dessert Herbal Infusion",
-        frenchName: "Granité au Romarin & Citron Vert",
-        description: "Wild rosemary granite, kaffir lime pearls, blossom honey droplets.",
+        frenchName: "Rosemary & Citrus Granita",
+        description: "Wild rosemary granita, kaffir lime pearls, blossom honey droplets.",
         wineMatch: "Cleansing Palate Infusion"
       },
       {
         courseNumber: 8,
         dishName: "Celestial Citrus & Chocolate Lumina",
-        frenchName: "Agrumes Célestes & Sphère de Chocolat",
-        description: "Duo of Meyer lemon tart and 72% Valrhona molten sphere with 24k gold leaf.",
-        wineMatch: "Château d'Yquem 2015 / Taylor Fladgate Port 1970"
+        frenchName: "Citrus Tart & Dark Chocolate Sphere",
+        description: "Duo of Meyer lemon tart and 72% molten chocolate sphere with 24k gold leaf.",
+        wineMatch: "Aged Single Vintage Reserve / Port 2010"
       }
     ]
   },
   {
     id: 'seasonal-flora',
     title: "Flora & Terroir (Vegetarian Tasting)",
-    frenchTitle: "Menu Botanique en 6 Actes",
+    frenchTitle: "6-Course Botanical & Garden Tasting",
     coursesCount: 6,
-    pricePerPerson: 290,
-    winePairingPrice: 170,
-    description: "A celebrating tribute to biodynamic French micro-farms, wild mushrooms, heirloom tubers, and herbal extracts.",
+    pricePerPerson: 22000,
+    winePairingPrice: 11000,
+    description: "A celebrating tribute to organic micro-farms in the Margalla Hills, wild mountain mushrooms, heirloom tubers, and herbal extracts.",
     courses: [
       {
         courseNumber: 1,
         dishName: "Garden Blossom Infusion",
-        frenchName: "Consommé d'Herbes Sauvages",
+        frenchName: "Wild Herb Consommé",
         description: "Clarified vegetable broth steeped with lemon verbena, chervil, and gold leaf.",
-        wineMatch: "Riesling Grand Cru Clos Sainte Hune 2017"
+        wineMatch: "Grand Reserve Dry Riesling 2020"
       },
       {
         courseNumber: 2,
         dishName: "Symphony of Celeriac",
-        frenchName: "Céleri à la Truffe Noire",
-        description: "Salt-baked root, black Périgord emulsion, hazelnut crisp.",
-        wineMatch: "Meursault 1er Cru 2019"
+        frenchName: "Celeriac & Black Truffle",
+        description: "Salt-baked root, black winter truffle emulsion, hazelnut crisp.",
+        wineMatch: "Reserve Chardonnay 2021"
       },
       {
         courseNumber: 3,
         dishName: "Morel Mushroom Tartlet",
-        frenchName: "Tartelette aux Morilles des Bois",
-        description: "Wild spring morels glazed with vin jaune, smoked butter, mountain cheese cloud.",
-        wineMatch: "Château-Chalon Vin Jaune 2014"
+        frenchName: "Wild Mountain Morels",
+        description: "Wild spring morels glazed with herbal glaze, smoked butter, mountain cheese cloud.",
+        wineMatch: "Artisanal Aged White Reserve 2018"
       },
       {
         courseNumber: 4,
         dishName: "Charred Heirloom Baby Artichoke",
-        frenchName: "Artichaut Poivrade Rôti",
-        description: "Barigoule glaze, pine nut emulsion, pickled shallot blossoms.",
-        wineMatch: "Châteauneuf-du-Pape Blanc 2020"
+        frenchName: "Roasted Artichoke & Shallot",
+        description: "Herbal glaze, pine nut emulsion, pickled shallot blossoms.",
+        wineMatch: "Estate White Blend 2021"
       },
       {
         courseNumber: 5,
         dishName: "Artisanal Aged Farmhouse Cheeses",
-        frenchName: "Sélect de Fromages Affinés",
-        description: "Selection from Master Affineur Bernard Antony with honeycomb.",
-        wineMatch: "Echezeaux Grand Cru Domaine de la Romanée-Conti 2015"
+        frenchName: "Local & Imported Cheese Selection",
+        description: "Selection of aged cheeses served with local raw honeycomb and crisp lavash.",
+        wineMatch: "Grand Vintage Red 2017"
       },
       {
         courseNumber: 6,
         dishName: "Celestial Citrus Symphony",
-        frenchName: "Agrumes Célestes",
+        frenchName: "Citrus & Bergamot Sorbet",
         description: "Deconstructed citrus, bergamot sorbet, gold leaf.",
-        wineMatch: "Château d'Yquem Sauternes 2015"
+        wineMatch: "Golden Botrytis Dessert Nectar 2018"
       }
     ]
   }
@@ -299,62 +299,62 @@ export const TASTING_MENUS: TastingMenu[] = [
 
 export const SUPPLIERS: SupplierPartner[] = [
   {
-    id: 'perigord-truffles',
-    name: "Maison Poinset",
-    location: "Dordogne, France",
-    produce: "Wild Périgord Black Truffles",
-    description: "Three generations of truffle hounds seeking mature Tuber melanosporum in chalky oak groves.",
+    id: 'swat-truffles',
+    name: "Margalla & Swat Organic Estate",
+    location: "Swat Valley & Margalla Hills",
+    produce: "Wild Truffles, Micro-Greens & Honey",
+    description: "Dedicated mountain foragers and organic farms cultivating pure herbs, wild mushrooms, and raw mountain honey.",
     imageUrl: IMAGES.truffleHarvest
   },
   {
-    id: 'brittany-seafood',
-    name: "Cap de Saint-Brieuc",
-    location: "Brittany Coast",
-    produce: "Hand-Dived Sea Scallops & Wild Turbot",
-    description: "Sustainable artisanal divers harvesting pristine shellfish daily from cold tidal waters.",
+    id: 'arabian-seafood',
+    name: "Coastal Arabian Sea Harvest",
+    location: "Arabian Sea Coast",
+    produce: "Hand-Dived Scallops & Wild Turbot",
+    description: "Sustainable artisanal fisheries delivering wild caught sea produce daily in temperature-controlled transport.",
     imageUrl: IMAGES.maritimeWhisper
   },
   {
-    id: 'normandy-dairy',
-    name: "Ferme du Val de Saâne",
-    location: "Normandy, France",
-    produce: "Raw Jersey Cow Butter & Cream",
-    description: "Heritage cows grazing on coastal grass producing butter with unmatched fat density and hazelnut sweetness.",
+    id: 'hunza-dairy',
+    name: "Hunza Valley Dairy Farm",
+    location: "Hunza Valley, Gilgit-Baltistan",
+    produce: "Artisanal Butter, Cream & Aged Cheese",
+    description: "High-altitude heritage cattle grazing on mountain pastures producing rich cream with deep nuttiness.",
     imageUrl: IMAGES.vegetables
   },
   {
-    id: 'provence-organic',
-    name: "Les Jardins de la Paix",
-    location: "Provence, France",
-    produce: "Bio-dynamic Heirloom Micro-greens & Citrus",
-    description: "Sun-drenched Mediterranean soil yielding aromatic finger limes, Meyer lemon, and wild herbs.",
+    id: 'f6-gardens',
+    name: "F-6 Botanical Micro-Farm",
+    location: "Sector F-6, Islamabad",
+    produce: "Biodynamic Micro-Greens & Citrus",
+    description: "In-house urban hydroponic garden yielding fresh herbs, edible flowers, and fragrant finger limes.",
     imageUrl: IMAGES.farmLandscape
   }
 ];
 
 export const REVIEWS: Review[] = [
   {
-    id: 'michelin',
-    author: "Michelin Guide 2024",
+    id: 'guide-review',
+    author: "International Dining Review 2024",
     source: "Inspector's Choice",
     rating: 5,
-    quote: "Julian Vane operates at the absolute peak of contemporary French haute cuisine. Every plate is an awe-inspiring union of technical perfection and poetic restraint.",
+    quote: "Julian Vane operates at the absolute peak of contemporary fine dining in F-6 Islamabad. Every plate is an awe-inspiring union of technical perfection and poetic restraint.",
     date: "November 2024"
   },
   {
     id: '50best',
-    author: "World's 50 Best Restaurants",
-    source: "Ranked #4 Worldwide",
+    author: "Asian Culinary Excellence",
+    source: "Top Destination Islamabad",
     rating: 5,
-    quote: "L'ÉLOQUENCE redefines the luxury dining room. Silence, space, and flavor harmonize into an unforgettable 3-hour theatrical journey.",
+    quote: "L'ÉLOQUENCE redefines luxury dining in Pakistan. Silence, elegant architecture, and flavor harmonize into an unforgettable 3-hour journey.",
     date: "October 2024"
   },
   {
-    id: 'le-figaro',
-    author: "François-Régis Gaudry",
-    source: "Le Figaro Gastronomie",
+    id: 'food-critic',
+    author: "The Capital Gourmet",
+    source: "Islamabad Food & Lifestyle",
     rating: 5,
-    quote: "The Maritime Whisper dish alone merits a transatlantic voyage. A masterclass in texture, acidity, and raw emotional resonance.",
+    quote: "The Maritime Whisper dish alone merits a trip across the city. A masterclass in texture, acidity, and raw emotional resonance.",
     date: "September 2024"
   }
 ];

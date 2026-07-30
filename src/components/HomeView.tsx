@@ -32,7 +32,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ setActiveView, onSelectDish 
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#c5a059]/15 border border-[#c5a059]/40 backdrop-blur-md">
             <Sparkles className="w-3.5 h-3.5 text-[#c5a059]" />
             <span className="text-[11px] font-sans-montserrat tracking-[0.3em] uppercase text-[#c5a059] font-medium">
-              3 Michelin Stars • Place Vendôme Paris
+              F-6 Sector • Islamabad
             </span>
           </div>
 
@@ -131,7 +131,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ setActiveView, onSelectDish 
             </blockquote>
 
             <p className="text-sm font-sans-montserrat text-[#a09e99] leading-relaxed font-light">
-              At L'ÉLOQUENCE, dining is elevated beyond nourishment into an immersive emotional dialogue. We source rare ingredients from organic micro-farms across France, honoring seasonal rhythms and preserving natural purity without superfluous ornament.
+              At L'ÉLOQUENCE, dining is elevated beyond nourishment into an immersive emotional dialogue. We source rare ingredients from organic micro-farms across the Margalla Hills and Swat Valley, honoring seasonal rhythms and preserving natural purity without superfluous ornament.
             </p>
 
             <div className="pt-4 grid grid-cols-2 gap-6 border-t border-[#2a2c35]/80 text-xs font-sans-montserrat">
@@ -201,7 +201,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ setActiveView, onSelectDish 
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0b0c10] via-transparent to-transparent opacity-80"></div>
                     
                     <span className="absolute top-4 right-4 bg-[#0b0c10]/90 text-[#c5a059] text-xs font-serif-playfair font-semibold px-3 py-1 rounded-sm border border-[#c5a059]/30">
-                      €{dish.price}
+                      Rs. {dish.price.toLocaleString()}
                     </span>
                   </div>
 

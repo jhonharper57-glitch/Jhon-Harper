@@ -16,7 +16,7 @@ export const PrivateEventsView: React.FC<PrivateEventsViewProps> = () => {
     guests: '12',
     eventDate: '',
     eventType: 'Corporate Gala',
-    budgetPerGuest: '€400',
+    budgetPerGuest: 'Rs. 25,000',
     notes: ''
   });
 
@@ -48,7 +48,7 @@ export const PrivateEventsView: React.FC<PrivateEventsViewProps> = () => {
           {
             title: 'Salon Pompadour',
             guests: 'Up to 24 Guests',
-            desc: '18th-century wood-paneled private dining room overlooking Place Vendôme.',
+            desc: 'Wood-paneled private dining salon overlooking the gardens of Sector F-6.',
             img: IMAGES.aboutHero
           },
           {

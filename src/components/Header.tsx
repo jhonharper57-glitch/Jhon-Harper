@@ -24,12 +24,12 @@ export const Header: React.FC<HeaderProps> = ({ activeView, setActiveView }) => 
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const navItems: { id: PageView; label: string; frenchLabel: string; icon: React.ReactNode }[] = [
-    { id: 'home', label: 'The Experience', frenchLabel: 'L\'Expérience', icon: <Compass className="w-4 h-4" /> },
-    { id: 'menu', label: 'La Carte', frenchLabel: 'Le Menu', icon: <Utensils className="w-4 h-4" /> },
-    { id: 'reservations', label: 'Reservations', frenchLabel: 'Réservations', icon: <Calendar className="w-4 h-4" /> },
-    { id: 'story', label: 'Our Story', frenchLabel: 'Notre Histoire', icon: <BookOpen className="w-4 h-4" /> },
-    { id: 'events', label: 'Private Salons', frenchLabel: 'Salons Privés', icon: <Wine className="w-4 h-4" /> },
+  const navItems: { id: PageView; label: string; subLabel: string; icon: React.ReactNode }[] = [
+    { id: 'home', label: 'The Experience', subLabel: 'Atmosphere', icon: <Compass className="w-4 h-4" /> },
+    { id: 'menu', label: 'The Menu', subLabel: 'La Carte & Cellar', icon: <Utensils className="w-4 h-4" /> },
+    { id: 'reservations', label: 'Reservations', subLabel: 'Book Table', icon: <Calendar className="w-4 h-4" /> },
+    { id: 'story', label: 'Our Story', subLabel: 'Culinary Heritage', icon: <BookOpen className="w-4 h-4" /> },
+    { id: 'events', label: 'Private Salons', subLabel: 'Bespoke Events', icon: <Wine className="w-4 h-4" /> },
   ];
 
   return (
@@ -52,7 +52,7 @@ export const Header: React.FC<HeaderProps> = ({ activeView, setActiveView }) => 
             <span className="w-1.5 h-1.5 rounded-full bg-[#c5a059] inline-block animate-pulse"></span>
           </div>
           <p className="font-sans-montserrat text-[9px] sm:text-[10px] tracking-[0.35em] text-[#c5a059] uppercase font-light -mt-1">
-            Haute Gastronomie • Paris
+            Haute Gastronomie • F-6 Islamabad
           </p>
         </button>
 
@@ -82,12 +82,12 @@ export const Header: React.FC<HeaderProps> = ({ activeView, setActiveView }) => 
         {/* Right CTA Actions */}
         <div className="hidden md:flex items-center space-x-4">
           <a
-            href="tel:+33142685500"
+            href="tel:+92512825500"
             className="flex items-center gap-2 text-xs font-sans-montserrat text-[#a09e99] hover:text-[#c5a059] transition-colors px-2 py-1"
             title="Direct Concierge Line"
           >
             <Phone className="w-3.5 h-3.5 text-[#c5a059]" />
-            <span className="tracking-wider hidden lg:inline">+33 1 42 68 55 00</span>
+            <span className="tracking-wider hidden lg:inline">+92 51 282 5500</span>
           </a>
 
           <button
@@ -136,19 +136,19 @@ export const Header: React.FC<HeaderProps> = ({ activeView, setActiveView }) => 
                   {item.icon}
                   {item.label}
                 </span>
-                <span className="text-[10px] text-[#6e6c67] italic font-serif-cormorant capitalize">
-                  {item.frenchLabel}
+                <span className="text-[10px] text-[#8a8883] font-sans-montserrat uppercase">
+                  {item.subLabel}
                 </span>
               </button>
             ))}
 
             <div className="pt-4 flex flex-col gap-3">
               <a
-                href="tel:+33142685500"
+                href="tel:+92512825500"
                 className="flex items-center justify-center gap-2 py-3 text-xs font-sans-montserrat text-[#c5a059] border border-[#c5a059]/30 rounded-sm"
               >
                 <Phone className="w-4 h-4" />
-                <span>Concierge: +33 1 42 68 55 00</span>
+                <span>Concierge: +92 51 282 5500</span>
               </a>
 
               <button

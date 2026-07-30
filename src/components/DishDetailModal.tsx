@@ -43,8 +43,8 @@ export const DishDetailModal: React.FC<DishDetailModalProps> = ({ dish, onClose,
                 {dish.name}
               </h2>
             </div>
-            <span className="font-serif-playfair text-2xl font-semibold text-[#c5a059] bg-[#0b0c10]/80 px-4 py-1.5 rounded-sm border border-[#c5a059]/30">
-              €{dish.price}
+            <span className="font-serif-playfair text-xl sm:text-2xl font-semibold text-[#c5a059] bg-[#0b0c10]/80 px-4 py-1.5 rounded-sm border border-[#c5a059]/30">
+              Rs. {dish.price.toLocaleString()}
             </span>
           </div>
         </div>

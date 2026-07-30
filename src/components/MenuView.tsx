@@ -46,13 +46,13 @@ export const MenuView: React.FC<MenuViewProps> = ({ setActiveView, onSelectDish 
       {/* Header Banner */}
       <div className="text-center max-w-3xl mx-auto space-y-4">
         <span className="text-xs font-sans-montserrat tracking-[0.3em] text-[#c5a059] uppercase font-semibold">
-          Gastronomie Automne & Hiver 2024
+          Fine Gastronomie • F-6 Islamabad
         </span>
         <h1 className="font-serif-playfair text-4xl sm:text-6xl font-bold text-[#e0ded8]">
-          La Carte & <span className="gold-gradient-text italic font-serif-cormorant">Cellar</span>
+          The Menu & <span className="gold-gradient-text italic font-serif-cormorant">Cellar</span>
         </h1>
         <p className="text-xs sm:text-sm font-sans-montserrat text-[#a09e99] leading-relaxed font-light">
-          Each dish is crafted around hyper-seasonal flora and marine harvests, paired harmoniously with rare single-vineyard wines from our underground vault.
+          Each dish is crafted around hyper-seasonal flora and mountain harvests, paired harmoniously with rare single-vineyard vintages from our cellar.
         </p>
       </div>
 
@@ -138,10 +138,10 @@ export const MenuView: React.FC<MenuViewProps> = ({ setActiveView, onSelectDish 
 
                 <div className="text-left md:text-right space-y-1 shrink-0">
                   <div className="text-2xl font-serif-playfair font-bold text-[#c5a059]">
-                    €{menu.pricePerPerson} <span className="text-xs text-[#8a8883] font-normal font-sans-montserrat">/ guest</span>
+                    Rs. {menu.pricePerPerson.toLocaleString()} <span className="text-xs text-[#8a8883] font-normal font-sans-montserrat">/ guest</span>
                   </div>
                   <div className="text-xs text-[#a09e99] font-sans-montserrat">
-                    + €{menu.winePairingPrice} Sommelier Wine Pairing
+                    + Rs. {menu.winePairingPrice.toLocaleString()} Sommelier Wine Pairing
                   </div>
                 </div>
               </div>
@@ -229,7 +229,7 @@ export const MenuView: React.FC<MenuViewProps> = ({ setActiveView, onSelectDish 
                         </h3>
                       </div>
                       <span className="font-serif-playfair text-xl font-bold text-[#c5a059] shrink-0">
-                        €{dish.price}
+                        Rs. {dish.price.toLocaleString()}
                       </span>
                     </div>
 
@@ -303,12 +303,12 @@ export const MenuView: React.FC<MenuViewProps> = ({ setActiveView, onSelectDish 
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 text-xs font-sans-montserrat">
                 <div className="p-4 bg-[#0b0c10] border border-[#2a2c35] rounded-sm space-y-1">
-                  <p className="font-bold text-[#c5a059]">Classic Pairing (€170)</p>
-                  <p className="text-[11px] text-[#8a8883]">6 curated regional French appellations.</p>
+                  <p className="font-bold text-[#c5a059]">Classic Pairing (Rs. 10,000)</p>
+                  <p className="text-[11px] text-[#8a8883]">6 curated regional estate vintages.</p>
                 </div>
                 <div className="p-4 bg-[#0b0c10] border border-[#2a2c35] rounded-sm space-y-1">
-                  <p className="font-bold text-[#c5a059]">Grand Vintage Pairing (€320)</p>
-                  <p className="text-[11px] text-[#8a8883]">Rare Premier & Grand Cru vintages (1990–2010).</p>
+                  <p className="font-bold text-[#c5a059]">Grand Vintage Pairing (Rs. 20,000)</p>
+                  <p className="text-[11px] text-[#8a8883]">Rare Grand Cru vintages (1990–2010).</p>
                 </div>
               </div>
             </div>
@@ -348,7 +348,7 @@ export const MenuView: React.FC<MenuViewProps> = ({ setActiveView, onSelectDish 
               <div className="text-right">
                 <p className="text-xs font-sans-montserrat text-[#8a8883]">Estimated Menu Total</p>
                 <p className="font-serif-playfair text-xl font-bold text-[#c5a059]">
-                  €{totalCustomPrice}
+                  Rs. {totalCustomPrice.toLocaleString()}
                 </p>
               </div>
 
