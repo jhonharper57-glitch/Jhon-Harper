@@ -1,0 +1,6 @@
+{
+  "name": "L'ÉLOQUENCE",
+  "description": "An exquisite fine dining experience celebrating high gastronomy, seasonal artistry, and culinary elegance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

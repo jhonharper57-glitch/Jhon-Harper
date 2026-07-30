@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif-playfair {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  .font-serif-cormorant {
+    font-family: 'Cormorant Garamond', Garamond, Georgia, serif;
+  }
+  .font-sans-montserrat {
+    font-family: 'Montserrat', system-ui, sans-serif;
+  }
+}
+
+/* Custom Gold Accent Styles */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3e7e1 0%, #c5a059 50%, #dfba73 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-color: rgba(197, 160, 89, 0.3);
+}
+
+.gold-bg {
+  background-color: #c5a059;
+}
+
+.gold-hover:hover {
+  background-color: #b38f48;
+}
+
+/* Luxury Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0c10;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2c35;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a059;
+}
