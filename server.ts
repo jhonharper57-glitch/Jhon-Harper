@@ -21,7 +21,17 @@ interface EmailNotification {
   status: 'delivered' | 'sent';
 }
 
-const managerEmail = process.env.NOTIFICATION_EMAIL || "jhonharper57@gmail.com";
+let managerEmail = process.env.NOTIFICATION_EMAIL || "jhonharper57@gmail.com";
+
+app.post("/api/notifications/settings", (req, res) => {
+  const { newEmail } = req.body;
+  if (newEmail && typeof newEmail === 'string' && newEmail.includes('@')) {
+    managerEmail = newEmail.trim();
+    console.log(`Manager notification email updated to: ${managerEmail}`);
+    return res.json({ success: true, managerEmail, message: `Email updated to ${managerEmail}` });
+  }
+  res.status(400).json({ error: "Invalid email address" });
+});
 
 // In-memory data stores
 let inventoryItems: InventoryItem[] = [...INITIAL_INVENTORY_ITEMS];

@@ -19,6 +19,9 @@ interface NotificationLog {
 
 export const NotificationModal: React.FC<NotificationModalProps> = ({ isOpen, onClose }) => {
   const [logs, setLogs] = useState<NotificationLog[]>([]);
+  const [managerEmail, setManagerEmail] = useState('jhonharper57@gmail.com');
+  const [inputEmail, setInputEmail] = useState('jhonharper57@gmail.com');
+  const [savingEmail, setSavingEmail] = useState(false);
   const [loading, setLoading] = useState(false);
   const [testSending, setTestSending] = useState(false);
   const [testSuccess, setTestSuccess] = useState('');
@@ -30,11 +33,38 @@ export const NotificationModal: React.FC<NotificationModalProps> = ({ isOpen, on
       if (res.ok) {
         const data = await res.json();
         setLogs(data.recentNotifications || []);
+        if (data.managerEmail) {
+          setManagerEmail(data.managerEmail);
+          setInputEmail(data.managerEmail);
+        }
       }
     } catch (err) {
       console.log('Error fetching notification logs:', err);
     } finally {
       setLoading(false);
+    }
+  };
+
+  const handleUpdateEmail = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!inputEmail.includes('@')) return;
+    setSavingEmail(true);
+    try {
+      const res = await fetch('/api/notifications/settings', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ newEmail: inputEmail })
+      });
+      if (res.ok) {
+        const data = await res.json();
+        setManagerEmail(data.managerEmail);
+        setTestSuccess(`Target notification email updated to ${data.managerEmail}`);
+        await fetchSettings();
+      }
+    } catch (err) {
+      console.log('Error updating email:', err);
+    } finally {
+      setSavingEmail(false);
     }
   };
 
@@ -92,7 +122,7 @@ export const NotificationModal: React.FC<NotificationModalProps> = ({ isOpen, on
                 NK Foods Email Dispatch Center
               </h2>
               <p className="text-xs font-sans-montserrat text-[#a09e99]">
-                Manager Target Address: <strong className="text-[#c5a059]">jhonharper57@gmail.com</strong>
+                Manager Email Alerts: <strong className="text-[#c5a059]">{managerEmail}</strong>
               </p>
             </div>
           </div>
@@ -108,25 +138,54 @@ export const NotificationModal: React.FC<NotificationModalProps> = ({ isOpen, on
         {/* Content Body */}
         <div className="p-6 overflow-y-auto space-y-6 flex-1 text-xs font-sans-montserrat">
           
-          {/* Status Bar */}
-          <div className="p-4 bg-[#14161f] border border-[#c5a059]/30 rounded-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-            <div className="flex items-center gap-3">
-              <ShieldCheck className="w-6 h-6 text-emerald-400 shrink-0" />
-              <div>
-                <p className="font-semibold text-[#e0ded8] text-sm">Automated Email System Active</p>
-                <p className="text-[#8a8883] text-[11px]">
-                  All food orders, table bookings, & private salon inquiries forward instantly to <span className="text-[#c5a059]">jhonharper57@gmail.com</span>.
-                </p>
+          {/* Target Email Config Form */}
+          <div className="p-4 bg-[#14161f] border border-[#c5a059]/30 rounded-sm space-y-3">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2 text-[#c5a059]">
+                <Mail className="w-4 h-4" />
+                <span className="font-bold text-sm text-[#e0ded8]">Order Dispatch Email Address</span>
               </div>
+              <span className="text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-500/30">
+                ACTIVE
+              </span>
             </div>
+            
+            <p className="text-[11px] text-[#a09e99] leading-relaxed">
+              Whenever a customer places an order, books a table, or inquires about private dining, full details (Customer Name, Phone, Address, Items & Total) are dispatched to this email address.
+            </p>
 
+            <form onSubmit={handleUpdateEmail} className="flex gap-2">
+              <input
+                type="email"
+                required
+                value={inputEmail}
+                onChange={(e) => setInputEmail(e.target.value)}
+                placeholder="Enter recipient email (e.g. jhonharper57@gmail.com)"
+                className="flex-1 bg-[#181a22] border border-[#2a2c35] focus:border-[#c5a059] px-3 py-2 text-xs text-[#e0ded8] rounded-sm focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={savingEmail}
+                className="px-4 py-2 bg-[#c5a059] hover:bg-[#dfba73] text-[#0b0c10] font-bold text-xs rounded-sm transition-colors cursor-pointer disabled:opacity-50"
+              >
+                {savingEmail ? 'Saving...' : 'Update Email'}
+              </button>
+            </form>
+          </div>
+
+          {/* Test Action */}
+          <div className="flex items-center justify-between p-3.5 bg-[#181a22] border border-[#2a2c35] rounded-sm">
+            <div className="flex items-center gap-2">
+              <ShieldCheck className="w-4 h-4 text-emerald-400" />
+              <span className="text-xs text-[#e0ded8]">Test automatic dispatch to <strong>{managerEmail}</strong></span>
+            </div>
             <button
               onClick={sendTestEmail}
               disabled={testSending}
-              className="flex items-center gap-2 px-3.5 py-2 bg-[#c5a059] text-[#0b0c10] font-semibold text-xs rounded-sm hover:bg-[#dfba73] transition-colors shrink-0 disabled:opacity-50"
+              className="flex items-center gap-2 px-3.5 py-1.5 bg-[#2a2c35] hover:bg-[#383b47] text-[#c5a059] font-semibold text-xs rounded-sm transition-colors cursor-pointer disabled:opacity-50"
             >
               {testSending ? <RefreshCw className="w-3.5 h-3.5 animate-spin" /> : <Send className="w-3.5 h-3.5" />}
-              <span>Test Email Alert</span>
+              <span>Send Test Order Email</span>
             </button>
           </div>
 
