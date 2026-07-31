@@ -1,4 +1,4 @@
-export type PageView = 'home' | 'menu' | 'reservations' | 'story' | 'events';
+export type PageView = 'home' | 'menu' | 'reservations' | 'story' | 'events' | 'inventory';
 
 export interface MenuItem {
   id: string;
@@ -20,6 +20,55 @@ export interface MenuItem {
   };
   calories?: number;
   origin?: string;
+}
+
+export interface InventoryItem {
+  id: string;
+  sku: string;
+  name: string;
+  category: 'Meat & Seafood' | 'Spices & Grains' | 'Produce & Dairy' | 'Pantry & Asian Sauces' | 'Beverages & Cellar' | 'Packaging & Supplies';
+  quantity: number;
+  minReorderLevel: number;
+  targetQuantity: number;
+  unit: 'kg' | 'liters' | 'units' | 'packs' | 'bottles' | 'grams';
+  unitCost: number; // in PKR Rs.
+  supplier: string;
+  location: string;
+  lastRestocked: string;
+  status: 'In Stock' | 'Low Stock' | 'Out of Stock';
+  recipeLinks?: string[]; // IDs or names of menu items using this
+}
+
+export interface StockMovement {
+  id: string;
+  itemId: string;
+  itemName: string;
+  type: 'Stock In' | 'Kitchen Usage' | 'Waste / Loss' | 'Adjustment';
+  quantityChange: number;
+  unit: string;
+  reason: string;
+  timestamp: string;
+  performedBy: string;
+}
+
+export interface PurchaseOrder {
+  id: string;
+  poNumber: string;
+  supplierName: string;
+  supplierEmail: string;
+  createdDate: string;
+  expectedDelivery: string;
+  items: {
+    itemId: string;
+    itemName: string;
+    quantity: number;
+    unit: string;
+    unitCost: number;
+    totalCost: number;
+  }[];
+  totalAmount: number;
+  status: 'Draft' | 'Sent' | 'Received' | 'Cancelled';
+  notes?: string;
 }
 
 export interface TastingMenu {

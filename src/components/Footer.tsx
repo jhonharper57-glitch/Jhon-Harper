@@ -21,55 +21,55 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView }) => {
   };
 
   return (
-    <footer className="bg-[#07080a] border-t border-[#c5a059]/20 text-[#a09e99] pt-20 pb-12">
+    <footer className="bg-[#0f172a] text-slate-300 pt-16 pb-12 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Top Distinction Banner */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pb-16 border-b border-[#2a2c35]/60 text-center">
-          <div className="flex flex-col items-center p-4">
-            <Award className="w-7 h-7 text-[#c5a059] mb-2" />
-            <span className="font-serif-playfair text-lg text-[#e0ded8]">3 Michelin Stars</span>
-            <span className="text-[11px] font-sans-montserrat text-[#6e6c67] tracking-wider uppercase mt-1">Guide Michelin 2024</span>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pb-12 border-b border-slate-800 text-center">
+          <div className="flex flex-col items-center p-3">
+            <Award className="w-6 h-6 text-[#b48c36] mb-2" />
+            <span className="font-serif-playfair text-base sm:text-lg text-white font-semibold">Michelin Recommended</span>
+            <span className="text-[11px] font-sans-montserrat text-slate-400 tracking-wider uppercase mt-1">Culinary Guide 2024</span>
           </div>
-          <div className="flex flex-col items-center p-4">
-            <Award className="w-7 h-7 text-[#c5a059] mb-2" />
-            <span className="font-serif-playfair text-lg text-[#e0ded8]">#4 World's 50 Best</span>
-            <span className="text-[11px] font-sans-montserrat text-[#6e6c67] tracking-wider uppercase mt-1">Global Culinary Award</span>
+          <div className="flex flex-col items-center p-3">
+            <Award className="w-6 h-6 text-[#b48c36] mb-2" />
+            <span className="font-serif-playfair text-base sm:text-lg text-white font-semibold">#1 Asian Fusion</span>
+            <span className="text-[11px] font-sans-montserrat text-slate-400 tracking-wider uppercase mt-1">Pakistan Hospitality Award</span>
           </div>
-          <div className="flex flex-col items-center p-4">
-            <Award className="w-7 h-7 text-[#c5a059] mb-2" />
-            <span className="font-serif-playfair text-lg text-[#e0ded8]">Grand Sommelier</span>
-            <span className="text-[11px] font-sans-montserrat text-[#6e6c67] tracking-wider uppercase mt-1">1,800 Rare Cellar Bottles</span>
+          <div className="flex flex-col items-center p-3">
+            <Award className="w-6 h-6 text-[#b48c36] mb-2" />
+            <span className="font-serif-playfair text-base sm:text-lg text-white font-semibold">Master Chefs</span>
+            <span className="text-[11px] font-sans-montserrat text-slate-400 tracking-wider uppercase mt-1">Authentic Pakistani & Chinese</span>
           </div>
-          <div className="flex flex-col items-center p-4">
-            <Award className="w-7 h-7 text-[#c5a059] mb-2" />
-            <span className="font-serif-playfair text-lg text-[#e0ded8]">Les Grandes Tables</span>
-            <span className="text-[11px] font-sans-montserrat text-[#6e6c67] tracking-wider uppercase mt-1">Du Monde Member</span>
+          <div className="flex flex-col items-center p-3">
+            <Award className="w-6 h-6 text-[#b48c36] mb-2" />
+            <span className="font-serif-playfair text-base sm:text-lg text-white font-semibold">Executive Salons</span>
+            <span className="text-[11px] font-sans-montserrat text-slate-400 tracking-wider uppercase mt-1">VIP Private Dining</span>
           </div>
         </div>
 
         {/* Main Footer Links & Newsletter */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 py-12">
           
           {/* Brand Info */}
           <div className="md:col-span-4 space-y-4">
             <div className="flex items-center gap-2">
-              <span className="font-serif-playfair text-2xl tracking-[0.25em] font-bold text-[#e0ded8]">
-                L'ÉLOQUENCE
+              <span className="font-serif-playfair text-2xl tracking-[0.2em] font-bold text-white">
+                NK FOODS
               </span>
-              <span className="w-1.5 h-1.5 rounded-full bg-[#c5a059]"></span>
+              <span className="w-2 h-2 rounded-full bg-[#b48c36]"></span>
             </div>
-            <p className="font-serif-cormorant text-lg italic text-[#c5a059]">
-              "Where pure flavor transcends time and stillness becomes art."
+            <p className="font-serif-cormorant text-lg italic text-[#b48c36]">
+              "Elevating Pakistani tradition & Chinese wok perfection into an executive dining art."
             </p>
-            <p className="text-xs text-[#8a8883] leading-relaxed font-sans-montserrat pr-4">
-              Located in the heart of Islamabad's vibrant F-6 Markaz sector, L'ÉLOQUENCE delivers an unparalleled haute gastronomy journey led by Executive Chef Julian Vane.
+            <p className="text-xs text-slate-400 leading-relaxed font-sans-montserrat pr-4">
+              Located in the heart of Islamabad's vibrant F-6 Markaz, NK Foods offers an unprecedented gourmet experience blending rich heritage recipes with pristine modern presentation.
             </p>
-            <div className="flex items-center gap-4 pt-2">
-              <a href="#instagram" className="w-9 h-9 rounded-full border border-[#c5a059]/30 flex items-center justify-center text-[#c5a059] hover:bg-[#c5a059] hover:text-[#0b0c10] transition-colors">
+            <div className="flex items-center gap-3 pt-1">
+              <a href="#instagram" className="w-9 h-9 rounded-full border border-slate-700 flex items-center justify-center text-[#b48c36] hover:bg-[#b48c36] hover:text-white transition-colors">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href="#facebook" className="w-9 h-9 rounded-full border border-[#c5a059]/30 flex items-center justify-center text-[#c5a059] hover:bg-[#c5a059] hover:text-[#0b0c10] transition-colors">
+              <a href="#facebook" className="w-9 h-9 rounded-full border border-slate-700 flex items-center justify-center text-[#b48c36] hover:bg-[#b48c36] hover:text-white transition-colors">
                 <Facebook className="w-4 h-4" />
               </a>
             </div>
@@ -77,20 +77,20 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView }) => {
 
           {/* Location & Hours */}
           <div className="md:col-span-3 space-y-4">
-            <h4 className="font-sans-montserrat text-xs tracking-[0.25em] text-[#c5a059] uppercase font-semibold">
+            <h4 className="font-sans-montserrat text-xs tracking-[0.2em] text-[#b48c36] uppercase font-bold">
               Location & Hours
             </h4>
             <div className="space-y-3 text-xs">
               <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#c5a059] shrink-0 mt-0.5" />
-                <span>Block B, F-6 Markaz, Sector F-6, Islamabad, Pakistan</span>
+                <MapPin className="w-4 h-4 text-[#b48c36] shrink-0 mt-0.5" />
+                <span className="text-slate-300">Block B, F-6 Markaz, Sector F-6, Islamabad, Pakistan</span>
               </div>
               <div className="flex items-start gap-2.5">
-                <Clock className="w-4 h-4 text-[#c5a059] shrink-0 mt-0.5" />
+                <Clock className="w-4 h-4 text-[#b48c36] shrink-0 mt-0.5" />
                 <div>
-                  <p className="text-[#e0ded8] font-medium">Dinner Service:</p>
-                  <p>Tuesday – Sunday: 18:30 – 23:30</p>
-                  <p className="text-[#6e6c67] mt-1">Closed Mondays & Public Holidays</p>
+                  <p className="text-white font-semibold">Dining & Takeaway Hours:</p>
+                  <p className="text-slate-300">Monday – Sunday: 12:00 PM – 11:30 PM</p>
+                  <p className="text-slate-400 mt-1">Open 7 Days a Week</p>
                 </div>
               </div>
             </div>
@@ -98,33 +98,33 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView }) => {
 
           {/* Quick Links */}
           <div className="md:col-span-2 space-y-4">
-            <h4 className="font-sans-montserrat text-xs tracking-[0.25em] text-[#c5a059] uppercase font-semibold">
+            <h4 className="font-sans-montserrat text-xs tracking-[0.2em] text-[#b48c36] uppercase font-bold">
               Navigation
             </h4>
             <ul className="space-y-2 text-xs font-sans-montserrat">
               <li>
-                <button onClick={() => setActiveView('home')} className="hover:text-[#c5a059] transition-colors">
+                <button onClick={() => setActiveView('home')} className="text-slate-300 hover:text-[#b48c36] transition-colors cursor-pointer">
                   The Experience
                 </button>
               </li>
               <li>
-                <button onClick={() => setActiveView('menu')} className="hover:text-[#c5a059] transition-colors">
-                  La Carte & Cellar
+                <button onClick={() => setActiveView('menu')} className="text-slate-300 hover:text-[#b48c36] transition-colors cursor-pointer">
+                  Pakistani & Chinese Menu
                 </button>
               </li>
               <li>
-                <button onClick={() => setActiveView('reservations')} className="hover:text-[#c5a059] transition-colors">
+                <button onClick={() => setActiveView('reservations')} className="text-slate-300 hover:text-[#b48c36] transition-colors cursor-pointer">
                   Table Reservations
                 </button>
               </li>
               <li>
-                <button onClick={() => setActiveView('story')} className="hover:text-[#c5a059] transition-colors">
-                  Chef Julian Vane
+                <button onClick={() => setActiveView('inventory')} className="text-slate-300 hover:text-[#b48c36] transition-colors cursor-pointer">
+                  Inventory System
                 </button>
               </li>
               <li>
-                <button onClick={() => setActiveView('events')} className="hover:text-[#c5a059] transition-colors">
-                  Private Salons
+                <button onClick={() => setActiveView('story')} className="text-slate-300 hover:text-[#b48c36] transition-colors cursor-pointer">
+                  Our Heritage Story
                 </button>
               </li>
             </ul>
@@ -132,17 +132,17 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView }) => {
 
           {/* Newsletter Box */}
           <div className="md:col-span-3 space-y-4">
-            <h4 className="font-sans-montserrat text-xs tracking-[0.25em] text-[#c5a059] uppercase font-semibold">
-              Join The Inner Circle
+            <h4 className="font-sans-montserrat text-xs tracking-[0.2em] text-[#b48c36] uppercase font-bold">
+              Join The VIP Inner Circle
             </h4>
-            <p className="text-xs text-[#8a8883] leading-relaxed">
-              Receive priority seating notifications, private wine cellar invitations, and seasonal menu previews.
+            <p className="text-xs text-slate-400 leading-relaxed">
+              Receive priority seating notifications, exclusive seasonal specials, and executive chef recipes.
             </p>
 
             {subscribed ? (
-              <div className="flex items-center gap-2 p-3 bg-[#c5a059]/10 border border-[#c5a059]/30 rounded-sm text-xs text-[#c5a059]">
-                <Check className="w-4 h-4" />
-                <span>You are now subscribed to the Inner Circle.</span>
+              <div className="flex items-center gap-2 p-3 bg-emerald-950/60 border border-emerald-500/40 rounded-md text-xs text-emerald-300 font-semibold">
+                <Check className="w-4 h-4 text-emerald-400" />
+                <span>You are now subscribed to the VIP Inner Circle.</span>
               </div>
             ) : (
               <form onSubmit={handleSubscribe} className="space-y-2">
@@ -153,28 +153,28 @@ export const Footer: React.FC<FooterProps> = ({ setActiveView }) => {
                     placeholder="Enter your email"
                     value={newsletterEmail}
                     onChange={(e) => setNewsletterEmail(e.target.value)}
-                    className="w-full bg-[#12141a] border border-[#2a2c35] focus:border-[#c5a059] px-3.5 py-2.5 text-xs text-[#e0ded8] placeholder-[#6e6c67] rounded-sm focus:outline-none transition-colors"
+                    className="w-full bg-slate-800/80 border border-slate-700 focus:border-[#b48c36] px-3.5 py-2.5 text-xs text-white placeholder-slate-500 rounded-md focus:outline-none transition-colors"
                   />
                   <button
                     type="submit"
-                    className="absolute right-1 top-1 bottom-1 px-3 bg-[#c5a059] text-[#0b0c10] hover:bg-[#dfba73] transition-colors rounded-sm flex items-center justify-center cursor-pointer"
+                    className="absolute right-1 top-1 bottom-1 px-3 bg-[#b48c36] text-white hover:bg-[#9a7428] transition-colors rounded-md flex items-center justify-center cursor-pointer font-bold"
                   >
                     <ArrowRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
-                <p className="text-[10px] text-[#6e6c67]">We respect your privacy. Unsubscribe at any time.</p>
+                <p className="text-[10px] text-slate-500">Alerts sent to management & subscribed guests.</p>
               </form>
             )}
           </div>
         </div>
 
         {/* Bottom Copyright */}
-        <div className="pt-8 border-t border-[#2a2c35]/40 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#6e6c67] gap-4">
-          <p>© {new Date().getFullYear()} L'ÉLOQUENCE Restaurant Islamabad. All Rights Reserved.</p>
+        <div className="pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-400 gap-4">
+          <p>© {new Date().getFullYear()} NK Foods Gourmet Fine Dining Islamabad. All Rights Reserved.</p>
           <div className="flex items-center space-x-6">
-            <span className="hover:text-[#a09e99] cursor-pointer">Dress Code Policy: Smart Elegant</span>
-            <span className="hover:text-[#a09e99] cursor-pointer">Privacy Notice</span>
-            <span className="hover:text-[#a09e99] cursor-pointer">Press Inquiries</span>
+            <span className="hover:text-slate-200 cursor-pointer">Dress Code: Smart Casual / Elegant</span>
+            <span className="hover:text-slate-200 cursor-pointer">Privacy Notice</span>
+            <span className="hover:text-slate-200 cursor-pointer">Concierge Line: +92 51 282 5500</span>
           </div>
         </div>
       </div>

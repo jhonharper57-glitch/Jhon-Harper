@@ -7,6 +7,7 @@ import { MenuView } from './components/MenuView';
 import { ReservationsView } from './components/ReservationsView';
 import { StoryView } from './components/StoryView';
 import { PrivateEventsView } from './components/PrivateEventsView';
+import { InventoryView } from './components/InventoryView';
 import { DishDetailModal } from './components/DishDetailModal';
 import { NotificationModal } from './components/NotificationModal';
 import { OrderModal } from './components/OrderModal';
@@ -71,7 +72,7 @@ export default function App() {
         activeView={activeView} 
         setActiveView={setActiveView} 
         cartCount={totalCartCount}
-        onOpenNotifications={() => setIsNotificationModalOpen(true)}
+        onOpenNotificationModal={() => setIsNotificationModalOpen(true)}
         onOpenOrderModal={() => setIsOrderModalOpen(true)}
       />
 
@@ -96,6 +97,12 @@ export default function App() {
 
         {activeView === 'reservations' && (
           <ReservationsView 
+            setActiveView={setActiveView} 
+          />
+        )}
+
+        {activeView === 'inventory' && (
+          <InventoryView 
             setActiveView={setActiveView} 
           />
         )}
